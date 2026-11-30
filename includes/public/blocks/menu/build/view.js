@@ -125,7 +125,10 @@
 			Array.prototype.forEach.call( subs, function ( sub ) {
 				sub.classList.remove( 'shapeblock-sub-flip' );
 			} );
-			if ( isMobile( nav ) || nav.classList.contains( 'shapeblock-menu--vertical' ) ) {
+			// Only a menu that really turns into the mobile drawer skips this; one without a
+			// mobile menu stays a row of dropdowns on small screens and needs it most.
+			var drawer = isMobile( nav ) && nav.classList.contains( 'shapeblock-menu-has-mobile' );
+			if ( drawer || nav.classList.contains( 'shapeblock-menu--vertical' ) ) {
 				return;
 			}
 			var edge = document.documentElement.clientWidth;

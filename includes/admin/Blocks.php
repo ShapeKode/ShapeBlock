@@ -161,6 +161,12 @@ class Blocks {
                 'iconClass'    => 'shapeblock-icon-iconbox',
             ],
             [
+                'title'       => __( 'Call to Action', 'shapeblock' ),
+                'id'          => 'call-to-action',
+                'description' => __( 'A title, a short line and one or two buttons, with an image, an icon or a background picture.', 'shapeblock' ),
+                'iconClass'    => 'shapeblock-icon-button',
+            ],
+            [
                 'title'       => __( 'Divider', 'shapeblock' ),
                 'id'          => 'divider',
                 'description' => __( 'A line between sections, with text or an icon in it.', 'shapeblock' ),
@@ -304,6 +310,7 @@ class Blocks {
             'business-hours'    => 'content',
             'divider'           => 'content',
             'contact-info'      => 'content',
+            'call-to-action'    => 'content',
             'menu'              => 'header-footer',
             'search'            => 'header-footer',
             'breadcrumb'        => 'header-footer',

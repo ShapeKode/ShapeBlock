@@ -38,9 +38,9 @@ $target_date = gmdate( 'Y-m-d\TH:i:s\Z', $target_ts );
 $now_ts   = time();
 $distance = max( 0, $target_ts - $now_ts );
 $i_days    = (int) floor( $distance / 86400 );
-$i_hours   = (int) floor( ( $distance % 86400 ) / 3600 );
-$i_minutes = (int) floor( ( $distance % 3600 ) / 60 );
-$i_seconds = (int) ( $distance % 60 );
+$i_hours   = sprintf( '%02d', floor( ( $distance % 86400 ) / 3600 ) );
+$i_minutes = sprintf( '%02d', floor( ( $distance % 3600 ) / 60 ) );
+$i_seconds = sprintf( '%02d', $distance % 60 );
 
 $allowed_sep = [ 'shapeblock-cntdwn-space', 'shapeblock-cntdwn-bullets', 'shapeblock-cntdwn-dash' ];
 $separator   = isset( $attributes['separator'] ) && in_array( $attributes['separator'], $allowed_sep, true ) ? $attributes['separator'] : 'shapeblock-cntdwn-space';

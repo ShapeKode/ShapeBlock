@@ -88,12 +88,14 @@
 		display: inline-flex;
 		align-items: center;
 		flex-wrap: wrap;
+		flex-shrink: 0;
 		gap: 8px;
 		font-weight: 600;
 	}
 
+	// One line while it fits; a long time or note wraps instead of running off a phone screen.
 	&__time {
-		white-space: nowrap;
+		min-width: 0;
 	}
 
 	&__row.is-closed &__time {

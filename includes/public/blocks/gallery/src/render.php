@@ -267,7 +267,7 @@ $popup_class = $popup_enabled ? 'shapeblock-popup-enabled' : '';
 						}
 						if ( ! empty( $description ) ) {
 							$description_tag = \ShapeBlock\Frontend\Helper::text_tag( $description );
-							echo '<' . esc_attr( $description_tag ) . ' class="shapeblock-gallery-description">' . wp_kses_post( $description ) . '</' . esc_attr( $description_tag ) . '>';
+							echo '<' . tag_escape( $description_tag ) . ' class="shapeblock-gallery-description">' . wp_kses_post( $description ) . '</' . tag_escape( $description_tag ) . '>';
 						}
 						?>
 					</div>

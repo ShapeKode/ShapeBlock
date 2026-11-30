@@ -34,6 +34,10 @@
 
 		var intervalId;
 
+		function pad(n) {
+			return n < 10 ? '0' + n : String(n);
+		}
+
 		function update() {
 			var distance = targetDate - Date.now();
 
@@ -46,10 +50,11 @@
 				return;
 			}
 
+			// Hours, minutes and seconds keep two digits so the numbers don't jump in width.
 			daysEl.textContent = Math.floor(distance / DAY);
-			hoursEl.textContent = Math.floor((distance % DAY) / HOUR);
-			minutesEl.textContent = Math.floor((distance % HOUR) / MINUTE);
-			secondsEl.textContent = Math.floor((distance % MINUTE) / SECOND);
+			hoursEl.textContent = pad(Math.floor((distance % DAY) / HOUR));
+			minutesEl.textContent = pad(Math.floor((distance % HOUR) / MINUTE));
+			secondsEl.textContent = pad(Math.floor((distance % MINUTE) / SECOND));
 		}
 
 		update();

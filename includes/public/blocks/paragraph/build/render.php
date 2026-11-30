@@ -32,7 +32,7 @@ $typo = function ( $obj ) use ( $H ) {
 	if ( ! empty( $obj['fontStyle'] ) ) $out['font-style'] = $obj['fontStyle'];
 	if ( ! empty( $obj['textTransform'] ) ) $out['text-transform'] = $obj['textTransform'];
 	if ( ! empty( $obj['lineHeight'] ) ) $out['line-height'] = $obj['lineHeight'];
-	if ( ! empty( $obj['letterSpacing'] ) ) $out['letter-spacing'] = $H::ensure_unit( $obj['letterSpacing'] );
+	if ( isset( $obj['letterSpacing'] ) && '' !== $obj['letterSpacing'] ) $out['letter-spacing'] = $H::ensure_unit( $obj['letterSpacing'] );
 	if ( ! empty( $obj['textDecoration'] ) ) $out['text-decoration'] = $obj['textDecoration'];
 	return $out;
 };

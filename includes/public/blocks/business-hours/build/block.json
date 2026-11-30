@@ -2,7 +2,7 @@
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
   "name": "shapeblock/business-hours",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "title": "Business Hours",
   "category": "shapeblock",
   "description": "Opening hours for each day, with today highlighted and an Open now or Closed now badge that follows the site time.",

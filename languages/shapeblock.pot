@@ -2,24 +2,25 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: ShapeBlock 1.1.1\n"
+"Project-Id-Version: ShapeBlock 1.1.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/shapeblock\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-22T04:34:17+00:00\n"
+"POT-Creation-Date: 2026-11-26T08:44:06+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.10.0\n"
 "X-Domain: shapeblock\n"
 
 #. Plugin Name of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 #: includes/public/blocks/blocks.php:924
 #: includes/public/blocks/pricing-table/pricing-table.php:130
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:1
 #: includes/public/blocks/custom-components/IconPicker.js:29
@@ -49,22 +50,22 @@ msgid "ShapeBlock"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "https://shapekode.com/product/shapeblock/"
 msgstr ""
 
 #. Description of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "A library of 80+ Gutenberg blocks with Pro - sliders, carousels, grids, tabs, counters and more - with full styling and per-device controls."
 msgstr ""
 
 #. Author of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "ShapeKode"
 msgstr ""
 
 #. Author URI of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "https://profiles.wordpress.org/shapekode22/"
 msgstr ""
 
@@ -209,6 +210,12 @@ msgstr ""
 #: includes/public/blocks/button/src/edit.js:187
 #: includes/public/blocks/button/src/edit.js:227
 #: includes/public/blocks/button/src/edit.js:294
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:125
+#: includes/public/blocks/call-to-action/src/edit.js:148
+#: includes/public/blocks/call-to-action/src/edit.js:168
+#: includes/public/blocks/call-to-action/src/edit.js:223
+#: includes/public/blocks/call-to-action/src/edit.js:318
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:147
 #: includes/public/blocks/contact-info/src/edit.js:225
@@ -404,6 +411,14 @@ msgid "Phone, email, address and more, each with an icon and a link."
 msgstr ""
 
 #: includes/admin/Blocks.php:164
+msgid "Call to Action"
+msgstr ""
+
+#: includes/admin/Blocks.php:166
+msgid "A title, a short line and one or two buttons, with an image, an icon or a background picture."
+msgstr ""
+
+#: includes/admin/Blocks.php:170
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:278
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -413,74 +428,74 @@ msgstr ""
 msgid "Divider"
 msgstr ""
 
-#: includes/admin/Blocks.php:166
+#: includes/admin/Blocks.php:172
 msgid "A line between sections, with text or an icon in it."
 msgstr ""
 
-#: includes/admin/Blocks.php:170
+#: includes/admin/Blocks.php:176
 msgid "Business Hours"
 msgstr ""
 
-#: includes/admin/Blocks.php:172
+#: includes/admin/Blocks.php:178
 msgid "Opening hours with today highlighted and an Open now badge."
 msgstr ""
 
-#: includes/admin/Blocks.php:176
+#: includes/admin/Blocks.php:182
 #: includes/public/blocks/custom-components/TableEditing.js:45
 #: includes/public/blocks/table/build/index.js:1
 #: includes/public/blocks/table/src/sidebar.js:126
 msgid "Table"
 msgstr ""
 
-#: includes/admin/Blocks.php:178
+#: includes/admin/Blocks.php:184
 msgid "Data table with icons."
 msgstr ""
 
-#: includes/admin/Blocks.php:182
+#: includes/admin/Blocks.php:188
 #: includes/public/blocks/social-share/build/index.js:2
 #: includes/public/blocks/social-share/src/edit.js:109
 msgid "Social Share"
 msgstr ""
 
-#: includes/admin/Blocks.php:184
+#: includes/admin/Blocks.php:190
 msgid "Share buttons for socials."
 msgstr ""
 
-#: includes/admin/Blocks.php:188
+#: includes/admin/Blocks.php:194
 msgid "Social Icon"
 msgstr ""
 
-#: includes/admin/Blocks.php:190
+#: includes/admin/Blocks.php:196
 msgid "Linked social media icons."
 msgstr ""
 
-#: includes/admin/Blocks.php:194
+#: includes/admin/Blocks.php:200
 #: includes/public/blocks/progress/build/index.js:1
 #: includes/public/blocks/progress/src/edit.js:97
 msgid "Progress Bar"
 msgstr ""
 
-#: includes/admin/Blocks.php:196
+#: includes/admin/Blocks.php:202
 msgid "Progress and skill bars."
 msgstr ""
 
-#: includes/admin/Blocks.php:200
+#: includes/admin/Blocks.php:206
 msgid "Client Logo"
 msgstr ""
 
-#: includes/admin/Blocks.php:202
+#: includes/admin/Blocks.php:208
 msgid "A grid of client logos."
 msgstr ""
 
-#: includes/admin/Blocks.php:206
+#: includes/admin/Blocks.php:212
 msgid "Image Comparison"
 msgstr ""
 
-#: includes/admin/Blocks.php:208
+#: includes/admin/Blocks.php:214
 msgid "Before / after image slider."
 msgstr ""
 
-#: includes/admin/Blocks.php:212
+#: includes/admin/Blocks.php:218
 #: build/index.js:24
 #: includes/public/blocks/scroll-to-top/build/index.js:2
 #: includes/public/blocks/scroll-to-top/src/edit.js:87
@@ -488,19 +503,19 @@ msgstr ""
 msgid "Scroll to Top"
 msgstr ""
 
-#: includes/admin/Blocks.php:214
+#: includes/admin/Blocks.php:220
 msgid "Button back to page top."
 msgstr ""
 
-#: includes/admin/Blocks.php:218
+#: includes/admin/Blocks.php:224
 msgid "Offcanvas"
 msgstr ""
 
-#: includes/admin/Blocks.php:220
+#: includes/admin/Blocks.php:226
 msgid "Button that opens a panel."
 msgstr ""
 
-#: includes/admin/Blocks.php:224
+#: includes/admin/Blocks.php:230
 #: includes/public/blocks/search/build/render.php:288
 #: includes/public/blocks/search/build/render.php:329
 #: includes/public/blocks/search/src/render.php:288
@@ -512,77 +527,77 @@ msgstr ""
 msgid "Search"
 msgstr ""
 
-#: includes/admin/Blocks.php:226
+#: includes/admin/Blocks.php:232
 msgid "Search popup or search field."
 msgstr ""
 
-#: includes/admin/Blocks.php:230
+#: includes/admin/Blocks.php:236
 #: includes/public/blocks/breadcrumb/build/render.php:384
 #: includes/public/blocks/breadcrumb/src/render.php:384
 msgid "Breadcrumb"
 msgstr ""
 
-#: includes/admin/Blocks.php:232
+#: includes/admin/Blocks.php:238
 msgid "Breadcrumb trail for pages."
 msgstr ""
 
-#: includes/admin/Blocks.php:236
+#: includes/admin/Blocks.php:242
 #: includes/public/blocks/menu/build/render.php:624
 #: includes/public/blocks/menu/build/index.js:884
 msgid "Menu"
 msgstr ""
 
-#: includes/admin/Blocks.php:238
+#: includes/admin/Blocks.php:244
 msgid "Navigation menu with styles."
 msgstr ""
 
-#: includes/admin/Blocks.php:242
+#: includes/admin/Blocks.php:248
 msgid "Slider"
 msgstr ""
 
-#: includes/admin/Blocks.php:244
+#: includes/admin/Blocks.php:250
 msgid "Full-width image slider."
 msgstr ""
 
-#: includes/admin/Blocks.php:248
+#: includes/admin/Blocks.php:254
 msgid "Image Carousel"
 msgstr ""
 
-#: includes/admin/Blocks.php:250
+#: includes/admin/Blocks.php:256
 msgid "Images in a carousel."
 msgstr ""
 
-#: includes/admin/Blocks.php:254
+#: includes/admin/Blocks.php:260
 msgid "Isotope Filter"
 msgstr ""
 
-#: includes/admin/Blocks.php:256
+#: includes/admin/Blocks.php:262
 msgid "Filterable grid by category."
 msgstr ""
 
-#: includes/admin/Blocks.php:260
+#: includes/admin/Blocks.php:266
 msgid "Filterable List"
 msgstr ""
 
-#: includes/admin/Blocks.php:262
+#: includes/admin/Blocks.php:268
 msgid "Links with icons, filter buttons and search."
 msgstr ""
 
-#: includes/admin/Blocks.php:266
+#: includes/admin/Blocks.php:272
 msgid "Sticky Stack"
 msgstr ""
 
-#: includes/admin/Blocks.php:268
+#: includes/admin/Blocks.php:274
 msgid "Cards that stack on scroll."
 msgstr ""
 
-#: includes/admin/Blocks.php:325
+#: includes/admin/Blocks.php:332
 #: build/index.js:24
 #: src/components/admin-components/pro-features.jsx:128
 msgid "Free"
 msgstr ""
 
-#: includes/admin/Blocks.php:384
+#: includes/admin/Blocks.php:391
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/breadcrumb/src/edit.js:241
 #: includes/public/blocks/business-hours/build/index.js:1
@@ -591,6 +606,10 @@ msgstr ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:193
 #: includes/public/blocks/button/src/edit.js:344
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:136
+#: includes/public/blocks/call-to-action/src/edit.js:137
+#: includes/public/blocks/call-to-action/src/edit.js:352
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:309
 #: includes/public/blocks/column/build/index.js:1
@@ -673,12 +692,14 @@ msgstr ""
 msgid "Layout"
 msgstr ""
 
-#: includes/admin/Blocks.php:385
+#: includes/admin/Blocks.php:392
 #: includes/public/assets/js/template-library-admin.js:247
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/breadcrumb/src/edit.js:98
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:158
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:351
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/countdown/src/edit.js:149
 #: includes/public/blocks/filter-list/build/index.js:3
@@ -700,29 +721,29 @@ msgstr ""
 msgid "Content"
 msgstr ""
 
-#: includes/admin/Blocks.php:386
+#: includes/admin/Blocks.php:393
 #: includes/public/blocks/hover-box/build/index.js:2
 #: includes/public/blocks/hover-box/src/edit.js:155
 msgid "Media"
 msgstr ""
 
-#: includes/admin/Blocks.php:387
+#: includes/admin/Blocks.php:394
 msgid "Header Footer"
 msgstr ""
 
-#: includes/admin/Blocks.php:388
+#: includes/admin/Blocks.php:395
 msgid "Showcase"
 msgstr ""
 
-#: includes/admin/Blocks.php:389
+#: includes/admin/Blocks.php:396
 msgid "Posts & Site"
 msgstr ""
 
-#: includes/admin/Blocks.php:390
+#: includes/admin/Blocks.php:397
 msgid "Form"
 msgstr ""
 
-#: includes/admin/Blocks.php:391
+#: includes/admin/Blocks.php:398
 msgid "Feed"
 msgstr ""
 
@@ -1285,6 +1306,40 @@ msgstr ""
 msgid "Add a day in the block settings."
 msgstr ""
 
+#: includes/public/blocks/call-to-action/build/render.php:44
+#: includes/public/blocks/call-to-action/src/render.php:44
+msgid "Limited offer"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/render.php:45
+#: includes/public/blocks/call-to-action/src/render.php:45
+msgid "Ready to get started?"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/render.php:46
+#: includes/public/blocks/call-to-action/src/render.php:46
+msgid "Tell people what they get and why now is the right time. Keep it to one or two short lines."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/render.php:63
+#: includes/public/blocks/call-to-action/src/render.php:63
+msgid "Get started"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/render.php:63
+#: includes/public/blocks/call-to-action/build/render.php:423
+#: includes/public/blocks/call-to-action/src/render.php:63
+#: includes/public/blocks/call-to-action/src/render.php:423
+#: includes/public/blocks/icon-box/build/render.php:335
+#: includes/public/blocks/icon-box/src/render.php:335
+msgid "Learn more"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/render.php:444
+#: includes/public/blocks/call-to-action/src/render.php:444
+msgid "Open link"
+msgstr ""
+
 #: includes/public/blocks/clients-logo-grid/build/render.php:41
 #: includes/public/blocks/clients-logo-grid/src/render.php:41
 msgid "Please add client logos."
@@ -1478,15 +1533,13 @@ msgstr ""
 msgid "Read more"
 msgstr ""
 
-#: includes/public/blocks/icon-box/build/render.php:335
-#: includes/public/blocks/icon-box/src/render.php:335
-msgid "Learn more"
-msgstr ""
-
 #: includes/public/blocks/icon/build/render.php:197
 #: includes/public/blocks/icon/src/render.php:197
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:228
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:121
+#: includes/public/blocks/call-to-action/src/edit.js:180
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:214
 #: includes/public/blocks/filter-list/build/index.js:3
@@ -1520,6 +1573,8 @@ msgstr ""
 
 #: includes/public/blocks/image-comparison/build/render.php:169
 #: includes/public/blocks/image-comparison/src/render.php:169
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:126
 #: includes/public/blocks/post-grid/build/index.js:2
 #: includes/public/blocks/post-grid/src/edit.js:374
 msgid "Before"
@@ -1527,6 +1582,8 @@ msgstr ""
 
 #: includes/public/blocks/image-comparison/build/render.php:172
 #: includes/public/blocks/image-comparison/src/render.php:172
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:126
 #: includes/public/blocks/post-grid/build/index.js:2
 #: includes/public/blocks/post-grid/src/edit.js:375
 msgid "After"
@@ -1908,6 +1965,13 @@ msgstr[1] ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:304
 #: includes/public/blocks/button/src/edit.js:310
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:261
+#: includes/public/blocks/call-to-action/src/edit.js:287
+#: includes/public/blocks/call-to-action/src/edit.js:293
+#: includes/public/blocks/call-to-action/src/edit.js:297
+#: includes/public/blocks/call-to-action/src/edit.js:320
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -2240,6 +2304,9 @@ msgstr ""
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:229
 #: includes/public/blocks/business-hours/src/edit.js:302
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:173
+#: includes/public/blocks/call-to-action/src/edit.js:292
 #: includes/public/blocks/counter/build/index.js:2
 #: includes/public/blocks/counter/src/edit.js:327
 #: includes/public/blocks/counter/src/edit.js:415
@@ -3742,6 +3809,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -3790,6 +3858,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -3873,6 +3942,8 @@ msgid "Responsive"
 msgstr ""
 
 #: includes/public/assets/js/template-library-admin.js:55
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:319
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:226
 #: includes/public/blocks/divider/build/index.js:2
@@ -4187,6 +4258,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -4258,6 +4330,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/countdown/build/index.js:1
@@ -4362,6 +4435,9 @@ msgid "Back to %s"
 msgstr ""
 
 #: includes/public/assets/js/template-library.js:240
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:117
+#: includes/public/blocks/call-to-action/src/edit.js:148
 #: includes/public/blocks/isotope/build/index.js:2
 #: includes/public/blocks/isotope/src/edit.js:349
 #: includes/public/blocks/team-grid/build/index.js:2
@@ -4407,6 +4483,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/countdown/build/index.js:1
@@ -4445,6 +4522,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/countdown/build/index.js:1
@@ -4486,6 +4564,7 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:282
 #: includes/public/blocks/button/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -4543,6 +4622,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -4591,6 +4671,9 @@ msgstr ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:243
 #: includes/public/blocks/button/src/edit.js:249
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:267
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:282
 #: includes/public/blocks/clients-logo-grid/src/edit.js:290
@@ -4678,6 +4761,8 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:221
@@ -4732,6 +4817,10 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:409
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:345
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:124
+#: includes/public/blocks/call-to-action/src/edit.js:353
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:310
 #: includes/public/blocks/column/build/index.js:1
@@ -4825,6 +4914,7 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:268
 #: includes/public/blocks/business-hours/src/edit.js:282
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -4868,6 +4958,7 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:268
 #: includes/public/blocks/business-hours/src/edit.js:282
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -4909,6 +5000,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -4948,6 +5040,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -4982,6 +5075,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -5016,6 +5110,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -5051,6 +5146,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -5086,6 +5182,10 @@ msgstr ""
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:268
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:148
+#: includes/public/blocks/call-to-action/src/edit.js:275
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -5139,6 +5239,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -5173,6 +5274,7 @@ msgstr ""
 
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:1
 #: includes/public/blocks/custom-components/IconPicker.js:142
@@ -5202,6 +5304,7 @@ msgstr ""
 
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:1
 #: includes/public/blocks/custom-components/IconPicker.js:160
@@ -5231,6 +5334,7 @@ msgstr ""
 
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:1
 #: includes/public/blocks/custom-components/IconPicker.js:171
@@ -5260,6 +5364,7 @@ msgstr ""
 
 #: includes/public/blocks/breadcrumb/build/index.js:1
 #: includes/public/blocks/button/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:1
 #: includes/public/blocks/custom-components/IconPicker.js:188
@@ -5290,6 +5395,7 @@ msgstr ""
 #. translators: %d: number of icons found.
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/counter/build/index.js:2
 #: includes/public/blocks/custom-components/IconPicker.js:193
@@ -5321,6 +5427,7 @@ msgstr[1] ""
 
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/counter/build/index.js:2
 #: includes/public/blocks/custom-components/IconPicker.js:220
@@ -5353,6 +5460,8 @@ msgstr ""
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:41
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:319
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:284
@@ -5435,6 +5544,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5469,6 +5579,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5503,6 +5614,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5537,6 +5649,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5573,6 +5686,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5607,6 +5721,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5643,6 +5758,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5677,6 +5793,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5711,6 +5828,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5745,6 +5863,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5779,6 +5898,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5813,6 +5933,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5847,6 +5968,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5881,6 +6003,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5915,6 +6038,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5949,6 +6073,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/countdown/build/index.js:1
 #: includes/public/blocks/counter/build/index.js:2
@@ -5983,6 +6108,8 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6033,6 +6160,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6076,6 +6204,8 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6120,6 +6250,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6163,6 +6294,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6206,6 +6338,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6253,6 +6386,9 @@ msgstr ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:29
 #: includes/public/blocks/button/src/edit.js:42
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:186
+#: includes/public/blocks/call-to-action/src/edit.js:196
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6353,6 +6489,8 @@ msgstr ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:30
 #: includes/public/blocks/button/src/edit.js:43
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:196
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:321
@@ -6438,6 +6576,9 @@ msgstr ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:31
 #: includes/public/blocks/button/src/edit.js:44
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:186
+#: includes/public/blocks/call-to-action/src/edit.js:196
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6532,6 +6673,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6576,6 +6718,9 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:200
+#: includes/public/blocks/call-to-action/src/edit.js:225
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:285
@@ -6642,6 +6787,9 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:200
+#: includes/public/blocks/call-to-action/src/edit.js:225
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:286
@@ -6697,6 +6845,9 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:200
+#: includes/public/blocks/call-to-action/src/edit.js:225
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:287
@@ -6760,6 +6911,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6803,6 +6955,7 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/build/index.js:2
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -6848,6 +7001,8 @@ msgstr ""
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:272
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:217
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:378
@@ -6903,6 +7058,9 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:325
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:258
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:215
+#: includes/public/blocks/call-to-action/src/edit.js:303
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:274
 #: includes/public/blocks/column/build/index.js:1
@@ -7001,6 +7159,7 @@ msgstr ""
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:260
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:388
@@ -7080,6 +7239,13 @@ msgstr ""
 #: includes/public/blocks/button/src/edit.js:248
 #: includes/public/blocks/button/src/edit.js:305
 #: includes/public/blocks/button/src/edit.js:311
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:243
+#: includes/public/blocks/call-to-action/src/edit.js:249
+#: includes/public/blocks/call-to-action/src/edit.js:260
+#: includes/public/blocks/call-to-action/src/edit.js:288
+#: includes/public/blocks/call-to-action/src/edit.js:321
+#: includes/public/blocks/call-to-action/src/edit.js:329
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/column/src/edit.js:400
@@ -7216,6 +7382,8 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/src/edit.js:87
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:35
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:238
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:106
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -7260,6 +7428,8 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/src/edit.js:88
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:36
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:238
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:107
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -7382,6 +7552,9 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/src/edit.js:143
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:266
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:195
+#: includes/public/blocks/call-to-action/src/edit.js:196
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:176
 #: includes/public/blocks/contact-info/src/edit.js:177
@@ -7580,6 +7753,8 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/src/edit.js:203
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:295
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:228
 #: includes/public/blocks/divider/build/index.js:2
 #: includes/public/blocks/divider/src/edit.js:160
 #: includes/public/blocks/feature-list/build/index.js:2
@@ -7634,6 +7809,11 @@ msgstr ""
 #: includes/public/blocks/breadcrumb/src/edit.js:183
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:212
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:120
+#: includes/public/blocks/call-to-action/src/edit.js:124
+#: includes/public/blocks/call-to-action/src/edit.js:170
+#: includes/public/blocks/call-to-action/src/edit.js:185
 #: includes/public/blocks/divider/build/index.js:2
 #: includes/public/blocks/divider/src/edit.js:106
 #: includes/public/blocks/divider/src/edit.js:109
@@ -7672,6 +7852,8 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:356
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:235
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:101
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:239
 #: includes/public/blocks/contact-info/src/edit.js:245
@@ -7825,6 +8007,10 @@ msgstr ""
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:241
 #: includes/public/blocks/button/src/edit.js:247
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:242
+#: includes/public/blocks/call-to-action/src/edit.js:248
+#: includes/public/blocks/call-to-action/src/edit.js:328
 #: includes/public/blocks/filter-list/build/index.js:3
 #: includes/public/blocks/filter-list/src/edit.js:441
 #: includes/public/blocks/filter-list/src/edit.js:447
@@ -7887,6 +8073,8 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:410
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:346
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:354
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:311
 #: includes/public/blocks/column/build/index.js:1
@@ -7966,6 +8154,7 @@ msgstr ""
 #: includes/public/blocks/business-hours/src/edit.js:299
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:250
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:283
 #: includes/public/blocks/clients-logo-grid/src/edit.js:291
@@ -8025,6 +8214,7 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -8054,6 +8244,7 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -8083,6 +8274,7 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -8114,6 +8306,7 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -8143,6 +8336,7 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -8172,6 +8366,7 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/button/build/index.js:2
+#: includes/public/blocks/call-to-action/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/column/build/index.js:1
 #: includes/public/blocks/contact-info/build/index.js:1
@@ -8201,6 +8396,7 @@ msgid "Shadow Color"
 msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/custom-components/SpacingControl.js:122
 #: includes/public/blocks/divider/build/index.js:2
@@ -8215,6 +8411,7 @@ msgid "Unit"
 msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/custom-components/SpacingControl.js:125
 #: includes/public/blocks/custom-components/SpacingControl.js:131
@@ -8230,6 +8427,7 @@ msgid "Unlink sides"
 msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/custom-components/SpacingControl.js:125
 #: includes/public/blocks/custom-components/SpacingControl.js:131
@@ -8308,6 +8506,9 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:199
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:172
+#: includes/public/blocks/call-to-action/src/edit.js:286
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:145
 #: includes/public/blocks/contact-info/src/edit.js:237
@@ -8458,6 +8659,9 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:218
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:160
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:179
 #: includes/public/blocks/clients-logo-grid/src/edit.js:207
@@ -8535,6 +8739,8 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:233
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:174
 #: includes/public/blocks/counter/build/index.js:2
 #: includes/public/blocks/counter/src/edit.js:447
 #: includes/public/blocks/faq/build/index.js:2
@@ -8664,6 +8870,9 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:265
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:45
+#: includes/public/blocks/call-to-action/src/edit.js:319
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:226
 #: includes/public/blocks/divider/build/index.js:2
@@ -8737,6 +8946,9 @@ msgstr ""
 
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:294
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:194
+#: includes/public/blocks/call-to-action/src/edit.js:266
 #: includes/public/blocks/hover-box/build/index.js:2
 #: includes/public/blocks/hover-box/src/edit.js:291
 msgid "Box"
@@ -8756,6 +8968,11 @@ msgstr ""
 #: includes/public/blocks/business-hours/build/index.js:1
 #: includes/public/blocks/business-hours/src/edit.js:326
 #: includes/public/blocks/business-hours/src/edit.js:332
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:268
+#: includes/public/blocks/call-to-action/src/edit.js:304
+#: includes/public/blocks/call-to-action/src/edit.js:314
+#: includes/public/blocks/call-to-action/src/edit.js:323
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:215
 #: includes/public/blocks/contact-info/src/edit.js:234
@@ -8914,6 +9131,8 @@ msgstr ""
 
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:197
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:126
 #: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:175
 #: includes/public/blocks/counter/build/index.js:2
@@ -8949,6 +9168,8 @@ msgstr ""
 
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:207
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:305
 msgid "Icon Spacing (px)"
 msgstr ""
 
@@ -8991,6 +9212,8 @@ msgstr ""
 
 #: includes/public/blocks/button/build/index.js:2
 #: includes/public/blocks/button/src/edit.js:226
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:124
 #: includes/public/blocks/isotope/build/index.js:2
 #: includes/public/blocks/isotope/src/edit.js:731
 msgid "Outline"
@@ -9041,6 +9264,552 @@ msgstr ""
 #: includes/public/blocks/icon/build/index.js:2
 #: includes/public/blocks/icon/src/edit.js:212
 msgid "Rotation (deg)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:159
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:46
+#: includes/public/blocks/hover-box/build/index.js:2
+#: includes/public/blocks/hover-box/src/edit.js:176
+#: includes/public/blocks/image-carousel/build/index.js:1
+#: includes/public/blocks/image-carousel/src/edit.js:229
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/search/build/index.js:2
+#: includes/public/blocks/search/src/edit.js:131
+#: includes/public/blocks/slider/build/index.js:1
+#: includes/public/blocks/slider/src/edit.js:197
+msgid "Replace Image"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:46
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "Choose Background Image"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:58
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "Or Image URL"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:68
+#: includes/public/blocks/custom-components/RangeControlWithUnit.js:11
+#: includes/public/blocks/divider/build/index.js:2
+#: includes/public/blocks/divider/src/edit.js:122
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/post-grid/build/index.js:1
+msgid "Size"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:71
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/layout-row/src/edit.js:395
+msgid "Auto"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:72
+#: includes/public/blocks/image-carousel/build/index.js:1
+#: includes/public/blocks/image-carousel/src/edit.js:41
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/slider/build/index.js:1
+#: includes/public/blocks/slider/src/edit.js:41
+#: includes/public/blocks/sticky-stack/build/index.js:2
+#: includes/public/blocks/sticky-stack/src/edit.js:494
+msgid "Cover"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:73
+#: includes/public/blocks/image-carousel/build/index.js:1
+#: includes/public/blocks/image-carousel/src/edit.js:42
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/slider/build/index.js:1
+#: includes/public/blocks/slider/src/edit.js:42
+#: includes/public/blocks/sticky-stack/build/index.js:2
+#: includes/public/blocks/sticky-stack/src/edit.js:495
+msgid "Contain"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:80
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:84
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "Repeat"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:83
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "No Repeat"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:85
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "Repeat Horizontally"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:86
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "Repeat Vertically"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:100
+#: includes/public/blocks/layout-row/build/index.js:1
+msgid "Attachment"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:1
+#: includes/public/blocks/column/build/index.js:1
+#: includes/public/blocks/custom-components/BackgroundImageControls.js:103
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/layout-row/src/edit.js:396
+msgid "Scroll"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:46
+#: includes/public/blocks/team-grid/build/index.js:2
+#: includes/public/blocks/team-grid/src/edit.js:48
+msgid "Side by Side"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:47
+msgid "Image Left"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:48
+msgid "Image Right"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:49
+msgid "Background Image"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:50
+#: includes/public/blocks/isotope/build/index.js:2
+#: includes/public/blocks/isotope/src/edit.js:670
+#: includes/public/blocks/post-grid/build/index.js:2
+#: includes/public/blocks/post-grid/src/edit.js:587
+#: includes/public/blocks/sticky-stack/build/index.js:2
+#: includes/public/blocks/sticky-stack/src/edit.js:221
+#: includes/public/blocks/sticky-stack/src/edit.js:425
+#: includes/public/blocks/team-grid/build/index.js:2
+#: includes/public/blocks/team-grid/src/edit.js:304
+msgid "Card"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:116
+#: includes/public/blocks/call-to-action/src/edit.js:306
+msgid "Primary Button"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:116
+#: includes/public/blocks/call-to-action/src/edit.js:308
+msgid "Secondary Button"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:120
+msgid "You can also type it right on the button."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:121
+msgid "Leave empty to show it without a link."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:122
+#: includes/public/blocks/call-to-action/src/edit.js:181
+#: includes/public/blocks/icon-list/build/index.js:2
+#: includes/public/blocks/icon-list/src/edit.js:161
+msgid "Open in a New Tab"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:123
+#: includes/public/blocks/call-to-action/src/edit.js:182
+#: includes/public/blocks/icon-list/build/index.js:2
+#: includes/public/blocks/icon-list/src/edit.js:162
+msgid "Add rel=\"nofollow\""
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:124
+msgid "Filled"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:145
+msgid "Choose the picture in Style › Background."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:147
+msgid "Image or Icon"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:148
+#: includes/public/blocks/call-to-action/src/edit.js:223
+#: includes/public/blocks/call-to-action/src/edit.js:313
+#: includes/public/blocks/feature-list/build/index.js:2
+#: includes/public/blocks/feature-list/src/edit.js:170
+#: includes/public/blocks/gallery/build/index.js:2
+#: includes/public/blocks/gallery/src/edit.js:420
+#: includes/public/blocks/hover-box/build/index.js:2
+#: includes/public/blocks/hover-box/src/edit.js:162
+#: includes/public/blocks/icon-box/build/index.js:2
+#: includes/public/blocks/icon-box/src/edit.js:135
+#: includes/public/blocks/image-carousel/build/index.js:1
+#: includes/public/blocks/image-carousel/src/edit.js:211
+#: includes/public/blocks/menu/build/index.js:787
+#: includes/public/blocks/post-grid/build/index.js:2
+#: includes/public/blocks/post-grid/src/edit.js:477
+#: includes/public/blocks/slider/build/index.js:1
+#: includes/public/blocks/slider/src/edit.js:179
+#: includes/public/blocks/sticky-stack/build/index.js:2
+#: includes/public/blocks/sticky-stack/src/edit.js:238
+#: includes/public/blocks/sticky-stack/src/edit.js:489
+#: includes/public/blocks/tab/build/index.js:2
+#: includes/public/blocks/tab/src/edit.js:272
+msgid "Image"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:159
+msgid "Choose Image"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:167
+msgid "Alternative Text"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:167
+msgid "Describe the picture for people who cannot see it."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:171
+msgid "Click any text on the preview to edit it there."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:172
+msgid "A small line above the title. Leave empty to hide it."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:175
+#: includes/public/blocks/call-to-action/src/edit.js:296
+#: includes/public/blocks/faq/build/index.js:2
+#: includes/public/blocks/faq/src/edit.js:425
+#: includes/public/blocks/feature-list/build/index.js:2
+#: includes/public/blocks/feature-list/src/edit.js:195
+#: includes/public/blocks/feature-list/src/edit.js:283
+#: includes/public/blocks/hover-box/build/index.js:2
+#: includes/public/blocks/hover-box/src/edit.js:201
+#: includes/public/blocks/hover-box/src/edit.js:324
+#: includes/public/blocks/icon-box/build/index.js:2
+#: includes/public/blocks/icon-box/src/edit.js:160
+#: includes/public/blocks/icon-box/src/edit.js:305
+#: includes/public/blocks/isotope/build/index.js:2
+#: includes/public/blocks/isotope/src/edit.js:244
+#: includes/public/blocks/isotope/src/edit.js:711
+#: includes/public/blocks/menu/build/index.js:831
+#: includes/public/blocks/pricing-table/build/index.js:1
+#: includes/public/blocks/pricing-table/src/edit.js:342
+#: includes/public/blocks/sticky-stack/build/index.js:2
+#: includes/public/blocks/sticky-stack/src/edit.js:229
+#: includes/public/blocks/sticky-stack/src/edit.js:452
+#: includes/public/blocks/tab/build/index.js:2
+#: includes/public/blocks/tab/src/edit.js:444
+#: includes/public/blocks/testimonials-grid/build/index.js:2
+#: includes/public/blocks/testimonials-grid/src/edit.js:176
+#: includes/public/blocks/testimonials-grid/src/edit.js:242
+msgid "Description"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:179
+msgid "Link the Whole Box"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:180
+msgid "A click anywhere on the box opens it. The buttons keep their own links."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:184
+#: includes/public/blocks/call-to-action/src/edit.js:327
+#: includes/public/blocks/isotope/build/index.js:2
+#: includes/public/blocks/isotope/src/edit.js:732
+#: includes/public/blocks/pricing-table/build/index.js:1
+#: includes/public/blocks/pricing-table/src/edit.js:300
+msgid "Ribbon"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:185
+msgid "A short word across the corner, such as New or -20%. Leave empty to hide it."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:186
+msgid "Corner"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:198
+msgid "Content Width (px)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:199
+msgid "Minimum Height (px)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:200
+msgid "Content Position"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:203
+msgid "Stack in One Column On"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:206
+msgid "Tablet and Mobile"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:207
+msgid "Mobile Only"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:208
+msgid "Never"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:218
+msgid "Space Between Parts (px)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:219
+msgid "Space Under Label and Title (px)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:220
+#: includes/public/blocks/filter-list/build/index.js:3
+#: includes/public/blocks/filter-list/src/edit.js:414
+msgid "Space Between Buttons (px)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:224
+#: includes/public/blocks/divider/build/index.js:2
+#: includes/public/blocks/divider/src/edit.js:123
+msgid "Width (%)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:225
+msgid "Vertical Position"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:225
+#: includes/public/blocks/gallery/build/index.js:2
+#: includes/public/blocks/gallery/src/edit.js:242
+msgid "Full"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:226
+#: includes/public/blocks/filter-list/build/index.js:3
+#: includes/public/blocks/filter-list/src/edit.js:478
+#: includes/public/blocks/image-comparison/build/index.js:1
+#: includes/public/blocks/image-comparison/src/edit.js:145
+#: includes/public/blocks/progress/build/index.js:1
+#: includes/public/blocks/progress/src/edit.js:131
+#: includes/public/blocks/search/build/index.js:2
+#: includes/public/blocks/search/src/edit.js:214
+#: includes/public/blocks/team-grid/build/index.js:2
+#: includes/public/blocks/team-grid/src/edit.js:295
+msgid "Height (px)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:227
+msgid "Fit"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:227
+#: includes/public/blocks/image-carousel/build/index.js:1
+#: includes/public/blocks/image-carousel/src/edit.js:43
+#: includes/public/blocks/slider/build/index.js:1
+#: includes/public/blocks/slider/src/edit.js:43
+msgid "Fill"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:227
+msgid "Whole Image"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:244
+#: includes/public/blocks/call-to-action/src/edit.js:250
+#: includes/public/blocks/contact-info/build/index.js:2
+#: includes/public/blocks/contact-info/src/edit.js:208
+#: includes/public/blocks/contact-info/src/edit.js:231
+#: includes/public/blocks/divider/build/index.js:2
+#: includes/public/blocks/divider/src/edit.js:164
+#: includes/public/blocks/faq/build/index.js:2
+#: includes/public/blocks/faq/src/edit.js:441
+#: includes/public/blocks/faq/src/edit.js:472
+#: includes/public/blocks/filter-list/build/index.js:3
+#: includes/public/blocks/filter-list/src/edit.js:443
+#: includes/public/blocks/filter-list/src/edit.js:449
+#: includes/public/blocks/filter-list/src/edit.js:514
+#: includes/public/blocks/icon-box/build/index.js:2
+#: includes/public/blocks/icon-box/src/edit.js:259
+#: includes/public/blocks/icon-box/src/edit.js:336
+#: includes/public/blocks/isotope/build/index.js:2
+#: includes/public/blocks/isotope/src/edit.js:601
+#: includes/public/blocks/isotope/src/edit.js:607
+#: includes/public/blocks/isotope/src/edit.js:676
+#: includes/public/blocks/isotope/src/edit.js:756
+#: includes/public/blocks/menu/build/index.js:1293
+#: includes/public/blocks/post-grid/build/index.js:2
+#: includes/public/blocks/post-grid/src/edit.js:613
+#: includes/public/blocks/search/build/index.js:2
+#: includes/public/blocks/search/src/edit.js:246
+#: includes/public/blocks/sticky-stack/build/index.js:2
+#: includes/public/blocks/sticky-stack/src/edit.js:473
+#: includes/public/blocks/tab/build/index.js:2
+#: includes/public/blocks/tab/src/edit.js:397
+#: includes/public/blocks/tab/src/edit.js:403
+msgid "Border Color"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:263
+#: includes/public/blocks/hover-box/build/index.js:2
+#: includes/public/blocks/hover-box/src/edit.js:309
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/layout-row/src/edit.js:613
+#: includes/public/blocks/post-grid/build/index.js:2
+#: includes/public/blocks/post-grid/src/edit.js:632
+msgid "Overlay"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:264
+#: includes/public/blocks/layout-row/build/index.js:1
+#: includes/public/blocks/layout-row/src/edit.js:624
+msgid "Overlay Opacity (%)"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:269
+#: includes/public/blocks/image-comparison/build/index.js:1
+#: includes/public/blocks/image-comparison/src/edit.js:255
+#: includes/public/blocks/tab/build/index.js:2
+#: includes/public/blocks/tab/src/edit.js:388
+#: includes/public/blocks/tab/src/edit.js:404
+#: includes/public/blocks/team-grid/build/index.js:2
+#: includes/public/blocks/team-grid/src/edit.js:309
+#: includes/public/blocks/team-grid/src/edit.js:410
+msgid "Shadow"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:270
+msgid "Shadow on Hover"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:272
+msgid "Hover Effect"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:276
+msgid "Lift the Box"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:277
+msgid "Zoom the Picture"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:278
+msgid "Gray Picture, Color on Hover"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:301
+#: includes/public/blocks/social-icon/build/index.js:2
+#: includes/public/blocks/social-icon/src/edit.js:177
+#: includes/public/blocks/social-share/build/index.js:2
+#: includes/public/blocks/social-share/src/edit.js:219
+msgid "Buttons"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:319
+#: includes/public/blocks/contact-info/build/index.js:2
+#: includes/public/blocks/contact-info/src/edit.js:226
+#: includes/public/blocks/divider/build/index.js:2
+#: includes/public/blocks/divider/src/edit.js:158
+#: includes/public/blocks/icon/build/index.js:2
+#: includes/public/blocks/icon/src/edit.js:188
+msgid "Framed"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/index.js:2
+#: includes/public/blocks/call-to-action/src/edit.js:322
+#: includes/public/blocks/divider/build/index.js:2
+#: includes/public/blocks/divider/src/edit.js:170
+msgid "Padding (px)"
 msgstr ""
 
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
@@ -9237,111 +10006,6 @@ msgstr ""
 #: includes/public/blocks/clients-logo-grid/build/index.js:1
 #: includes/public/blocks/clients-logo-grid/src/edit.js:293
 msgid "Transform Scale (e.g. 1.1)"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:46
-#: includes/public/blocks/hover-box/build/index.js:2
-#: includes/public/blocks/hover-box/src/edit.js:176
-#: includes/public/blocks/image-carousel/build/index.js:1
-#: includes/public/blocks/image-carousel/src/edit.js:229
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/search/build/index.js:2
-#: includes/public/blocks/search/src/edit.js:131
-#: includes/public/blocks/slider/build/index.js:1
-#: includes/public/blocks/slider/src/edit.js:197
-msgid "Replace Image"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:46
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "Choose Background Image"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:58
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "Or Image URL"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:68
-#: includes/public/blocks/custom-components/RangeControlWithUnit.js:11
-#: includes/public/blocks/divider/build/index.js:2
-#: includes/public/blocks/divider/src/edit.js:122
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/post-grid/build/index.js:1
-msgid "Size"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:71
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/layout-row/src/edit.js:395
-msgid "Auto"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:72
-#: includes/public/blocks/image-carousel/build/index.js:1
-#: includes/public/blocks/image-carousel/src/edit.js:41
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/slider/build/index.js:1
-#: includes/public/blocks/slider/src/edit.js:41
-#: includes/public/blocks/sticky-stack/build/index.js:2
-#: includes/public/blocks/sticky-stack/src/edit.js:494
-msgid "Cover"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:73
-#: includes/public/blocks/image-carousel/build/index.js:1
-#: includes/public/blocks/image-carousel/src/edit.js:42
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/slider/build/index.js:1
-#: includes/public/blocks/slider/src/edit.js:42
-#: includes/public/blocks/sticky-stack/build/index.js:2
-#: includes/public/blocks/sticky-stack/src/edit.js:495
-msgid "Contain"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:80
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:84
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "Repeat"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:83
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "No Repeat"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:85
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "Repeat Horizontally"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:86
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "Repeat Vertically"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:100
-#: includes/public/blocks/layout-row/build/index.js:1
-msgid "Attachment"
-msgstr ""
-
-#: includes/public/blocks/column/build/index.js:1
-#: includes/public/blocks/custom-components/BackgroundImageControls.js:103
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/layout-row/src/edit.js:396
-msgid "Scroll"
 msgstr ""
 
 #: includes/public/blocks/column/build/index.js:1
@@ -9783,50 +10447,8 @@ msgid "Row Box"
 msgstr ""
 
 #: includes/public/blocks/contact-info/build/index.js:2
-#: includes/public/blocks/contact-info/src/edit.js:208
-#: includes/public/blocks/contact-info/src/edit.js:231
-#: includes/public/blocks/divider/build/index.js:2
-#: includes/public/blocks/divider/src/edit.js:164
-#: includes/public/blocks/faq/build/index.js:2
-#: includes/public/blocks/faq/src/edit.js:441
-#: includes/public/blocks/faq/src/edit.js:472
-#: includes/public/blocks/filter-list/build/index.js:3
-#: includes/public/blocks/filter-list/src/edit.js:443
-#: includes/public/blocks/filter-list/src/edit.js:449
-#: includes/public/blocks/filter-list/src/edit.js:514
-#: includes/public/blocks/icon-box/build/index.js:2
-#: includes/public/blocks/icon-box/src/edit.js:259
-#: includes/public/blocks/icon-box/src/edit.js:336
-#: includes/public/blocks/isotope/build/index.js:2
-#: includes/public/blocks/isotope/src/edit.js:601
-#: includes/public/blocks/isotope/src/edit.js:607
-#: includes/public/blocks/isotope/src/edit.js:676
-#: includes/public/blocks/isotope/src/edit.js:756
-#: includes/public/blocks/menu/build/index.js:1293
-#: includes/public/blocks/post-grid/build/index.js:2
-#: includes/public/blocks/post-grid/src/edit.js:613
-#: includes/public/blocks/search/build/index.js:2
-#: includes/public/blocks/search/src/edit.js:246
-#: includes/public/blocks/sticky-stack/build/index.js:2
-#: includes/public/blocks/sticky-stack/src/edit.js:473
-#: includes/public/blocks/tab/build/index.js:2
-#: includes/public/blocks/tab/src/edit.js:397
-#: includes/public/blocks/tab/src/edit.js:403
-msgid "Border Color"
-msgstr ""
-
-#: includes/public/blocks/contact-info/build/index.js:2
 #: includes/public/blocks/contact-info/src/edit.js:209
 msgid "Lift on Hover"
-msgstr ""
-
-#: includes/public/blocks/contact-info/build/index.js:2
-#: includes/public/blocks/contact-info/src/edit.js:226
-#: includes/public/blocks/divider/build/index.js:2
-#: includes/public/blocks/divider/src/edit.js:158
-#: includes/public/blocks/icon/build/index.js:2
-#: includes/public/blocks/icon/src/edit.js:188
-msgid "Framed"
 msgstr ""
 
 #: includes/public/blocks/contact-info/build/index.js:2
@@ -10411,11 +11033,6 @@ msgid "You can also type it right on the divider."
 msgstr ""
 
 #: includes/public/blocks/divider/build/index.js:2
-#: includes/public/blocks/divider/src/edit.js:123
-msgid "Width (%)"
-msgstr ""
-
-#: includes/public/blocks/divider/build/index.js:2
 #: includes/public/blocks/divider/src/edit.js:127
 msgid "Weight (px)"
 msgstr ""
@@ -10438,11 +11055,6 @@ msgstr ""
 #: includes/public/blocks/divider/build/index.js:2
 #: includes/public/blocks/divider/src/edit.js:132
 msgid "Space Around Text or Icon (px)"
-msgstr ""
-
-#: includes/public/blocks/divider/build/index.js:2
-#: includes/public/blocks/divider/src/edit.js:170
-msgid "Padding (px)"
 msgstr ""
 
 #: includes/public/blocks/drop-caps/build/index.js:1
@@ -10685,34 +11297,6 @@ msgid "Question Border Radius"
 msgstr ""
 
 #: includes/public/blocks/faq/build/index.js:2
-#: includes/public/blocks/faq/src/edit.js:425
-#: includes/public/blocks/feature-list/build/index.js:2
-#: includes/public/blocks/feature-list/src/edit.js:195
-#: includes/public/blocks/feature-list/src/edit.js:283
-#: includes/public/blocks/hover-box/build/index.js:2
-#: includes/public/blocks/hover-box/src/edit.js:201
-#: includes/public/blocks/hover-box/src/edit.js:324
-#: includes/public/blocks/icon-box/build/index.js:2
-#: includes/public/blocks/icon-box/src/edit.js:160
-#: includes/public/blocks/icon-box/src/edit.js:305
-#: includes/public/blocks/isotope/build/index.js:2
-#: includes/public/blocks/isotope/src/edit.js:244
-#: includes/public/blocks/isotope/src/edit.js:711
-#: includes/public/blocks/menu/build/index.js:831
-#: includes/public/blocks/pricing-table/build/index.js:1
-#: includes/public/blocks/pricing-table/src/edit.js:342
-#: includes/public/blocks/sticky-stack/build/index.js:2
-#: includes/public/blocks/sticky-stack/src/edit.js:229
-#: includes/public/blocks/sticky-stack/src/edit.js:452
-#: includes/public/blocks/tab/build/index.js:2
-#: includes/public/blocks/tab/src/edit.js:444
-#: includes/public/blocks/testimonials-grid/build/index.js:2
-#: includes/public/blocks/testimonials-grid/src/edit.js:176
-#: includes/public/blocks/testimonials-grid/src/edit.js:242
-msgid "Description"
-msgstr ""
-
-#: includes/public/blocks/faq/build/index.js:2
 #: includes/public/blocks/faq/src/edit.js:457
 msgid "Accordion Icon"
 msgstr ""
@@ -10746,29 +11330,6 @@ msgstr ""
 #: includes/public/blocks/feature-list/build/index.js:2
 #: includes/public/blocks/feature-list/src/edit.js:147
 msgid "List Settings"
-msgstr ""
-
-#: includes/public/blocks/feature-list/build/index.js:2
-#: includes/public/blocks/feature-list/src/edit.js:170
-#: includes/public/blocks/gallery/build/index.js:2
-#: includes/public/blocks/gallery/src/edit.js:420
-#: includes/public/blocks/hover-box/build/index.js:2
-#: includes/public/blocks/hover-box/src/edit.js:162
-#: includes/public/blocks/icon-box/build/index.js:2
-#: includes/public/blocks/icon-box/src/edit.js:135
-#: includes/public/blocks/image-carousel/build/index.js:1
-#: includes/public/blocks/image-carousel/src/edit.js:211
-#: includes/public/blocks/menu/build/index.js:787
-#: includes/public/blocks/post-grid/build/index.js:2
-#: includes/public/blocks/post-grid/src/edit.js:477
-#: includes/public/blocks/slider/build/index.js:1
-#: includes/public/blocks/slider/src/edit.js:179
-#: includes/public/blocks/sticky-stack/build/index.js:2
-#: includes/public/blocks/sticky-stack/src/edit.js:238
-#: includes/public/blocks/sticky-stack/src/edit.js:489
-#: includes/public/blocks/tab/build/index.js:2
-#: includes/public/blocks/tab/src/edit.js:272
-msgid "Image"
 msgstr ""
 
 #: includes/public/blocks/feature-list/build/index.js:2
@@ -11140,11 +11701,6 @@ msgid "Filter Alignment"
 msgstr ""
 
 #: includes/public/blocks/filter-list/build/index.js:3
-#: includes/public/blocks/filter-list/src/edit.js:414
-msgid "Space Between Buttons (px)"
-msgstr ""
-
-#: includes/public/blocks/filter-list/build/index.js:3
 #: includes/public/blocks/filter-list/src/edit.js:418
 #: includes/public/blocks/isotope/build/index.js:2
 #: includes/public/blocks/isotope/src/edit.js:528
@@ -11181,19 +11737,6 @@ msgstr ""
 #: includes/public/blocks/search/build/index.js:2
 #: includes/public/blocks/search/src/edit.js:235
 msgid "Border Color (Focus)"
-msgstr ""
-
-#: includes/public/blocks/filter-list/build/index.js:3
-#: includes/public/blocks/filter-list/src/edit.js:478
-#: includes/public/blocks/image-comparison/build/index.js:1
-#: includes/public/blocks/image-comparison/src/edit.js:145
-#: includes/public/blocks/progress/build/index.js:1
-#: includes/public/blocks/progress/src/edit.js:131
-#: includes/public/blocks/search/build/index.js:2
-#: includes/public/blocks/search/src/edit.js:214
-#: includes/public/blocks/team-grid/build/index.js:2
-#: includes/public/blocks/team-grid/src/edit.js:295
-msgid "Height (px)"
 msgstr ""
 
 #: includes/public/blocks/filter-list/build/index.js:3
@@ -11300,11 +11843,6 @@ msgstr ""
 #: includes/public/blocks/post-grid/build/index.js:2
 #: includes/public/blocks/post-grid/src/edit.js:118
 msgid "Large"
-msgstr ""
-
-#: includes/public/blocks/gallery/build/index.js:2
-#: includes/public/blocks/gallery/src/edit.js:242
-msgid "Full"
 msgstr ""
 
 #: includes/public/blocks/gallery/build/index.js:2
@@ -12004,15 +12542,6 @@ msgstr ""
 msgid "Box Size"
 msgstr ""
 
-#: includes/public/blocks/hover-box/build/index.js:2
-#: includes/public/blocks/hover-box/src/edit.js:309
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/layout-row/src/edit.js:613
-#: includes/public/blocks/post-grid/build/index.js:2
-#: includes/public/blocks/post-grid/src/edit.js:632
-msgid "Overlay"
-msgstr ""
-
 #: includes/public/blocks/icon-box/build/index.js:2
 #: includes/public/blocks/icon-box/src/edit.js:165
 msgid "Show a button"
@@ -12116,16 +12645,6 @@ msgid "Read out by screen readers, as the item shows only an icon."
 msgstr ""
 
 #: includes/public/blocks/icon-list/build/index.js:2
-#: includes/public/blocks/icon-list/src/edit.js:161
-msgid "Open in a New Tab"
-msgstr ""
-
-#: includes/public/blocks/icon-list/build/index.js:2
-#: includes/public/blocks/icon-list/src/edit.js:162
-msgid "Add rel=\"nofollow\""
-msgstr ""
-
-#: includes/public/blocks/icon-list/build/index.js:2
 #: includes/public/blocks/icon-list/src/edit.js:86
 #: includes/public/blocks/icon-list/src/edit.js:302
 msgid "List item"
@@ -12206,13 +12725,6 @@ msgstr ""
 #: includes/public/blocks/icon/build/index.js:2
 #: includes/public/blocks/icon/src/edit.js:220
 msgid "Rotation Hover (deg)"
-msgstr ""
-
-#: includes/public/blocks/image-carousel/build/index.js:1
-#: includes/public/blocks/image-carousel/src/edit.js:43
-#: includes/public/blocks/slider/build/index.js:1
-#: includes/public/blocks/slider/src/edit.js:43
-msgid "Fill"
 msgstr ""
 
 #: includes/public/blocks/image-carousel/build/index.js:1
@@ -12590,17 +13102,6 @@ msgstr ""
 msgid "Knob Size (px)"
 msgstr ""
 
-#: includes/public/blocks/image-comparison/build/index.js:1
-#: includes/public/blocks/image-comparison/src/edit.js:255
-#: includes/public/blocks/tab/build/index.js:2
-#: includes/public/blocks/tab/src/edit.js:388
-#: includes/public/blocks/tab/src/edit.js:404
-#: includes/public/blocks/team-grid/build/index.js:2
-#: includes/public/blocks/team-grid/src/edit.js:309
-#: includes/public/blocks/team-grid/src/edit.js:410
-msgid "Shadow"
-msgstr ""
-
 #: includes/public/blocks/isotope/build/index.js:2
 #: includes/public/blocks/isotope/src/edit.js:299
 #: includes/public/blocks/isotope/src/edit.js:353
@@ -12848,18 +13349,6 @@ msgid "No Results Text Color"
 msgstr ""
 
 #: includes/public/blocks/isotope/build/index.js:2
-#: includes/public/blocks/isotope/src/edit.js:670
-#: includes/public/blocks/post-grid/build/index.js:2
-#: includes/public/blocks/post-grid/src/edit.js:587
-#: includes/public/blocks/sticky-stack/build/index.js:2
-#: includes/public/blocks/sticky-stack/src/edit.js:221
-#: includes/public/blocks/sticky-stack/src/edit.js:425
-#: includes/public/blocks/team-grid/build/index.js:2
-#: includes/public/blocks/team-grid/src/edit.js:304
-msgid "Card"
-msgstr ""
-
-#: includes/public/blocks/isotope/build/index.js:2
 #: includes/public/blocks/isotope/src/edit.js:706
 msgid "Color (Card Hover)"
 msgstr ""
@@ -12877,13 +13366,6 @@ msgstr ""
 #: includes/public/blocks/isotope/build/index.js:2
 #: includes/public/blocks/isotope/src/edit.js:723
 msgid "A tab sits on the top edge; above the title it shows as a square."
-msgstr ""
-
-#: includes/public/blocks/isotope/build/index.js:2
-#: includes/public/blocks/isotope/src/edit.js:732
-#: includes/public/blocks/pricing-table/build/index.js:1
-#: includes/public/blocks/pricing-table/src/edit.js:300
-msgid "Ribbon"
 msgstr ""
 
 #: includes/public/blocks/isotope/build/index.js:2
@@ -13033,11 +13515,6 @@ msgstr ""
 #: includes/public/blocks/layout-row/build/index.js:1
 #: includes/public/blocks/layout-row/src/edit.js:611
 msgid "Background Overlay"
-msgstr ""
-
-#: includes/public/blocks/layout-row/build/index.js:1
-#: includes/public/blocks/layout-row/src/edit.js:624
-msgid "Overlay Opacity (%)"
 msgstr ""
 
 #: includes/public/blocks/layout-row/build/index.js:1
@@ -14528,13 +15005,6 @@ msgid "Button Spacing (px)"
 msgstr ""
 
 #: includes/public/blocks/social-icon/build/index.js:2
-#: includes/public/blocks/social-icon/src/edit.js:177
-#: includes/public/blocks/social-share/build/index.js:2
-#: includes/public/blocks/social-share/src/edit.js:219
-msgid "Buttons"
-msgstr ""
-
-#: includes/public/blocks/social-icon/build/index.js:2
 #: includes/public/blocks/social-icon/src/edit.js:179
 msgid "Color Mode"
 msgstr ""
@@ -15280,11 +15750,6 @@ msgid "Choose photo"
 msgstr ""
 
 #: includes/public/blocks/team-grid/build/index.js:2
-#: includes/public/blocks/team-grid/src/edit.js:48
-msgid "Side by Side"
-msgstr ""
-
-#: includes/public/blocks/team-grid/build/index.js:2
 #: includes/public/blocks/team-grid/src/edit.js:49
 msgid "Color Back"
 msgstr ""
@@ -15792,6 +16257,8 @@ msgstr ""
 
 #: includes/public/blocks/button/build/block.json
 #: includes/public/blocks/button/src/block.json
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
 #: includes/public/blocks/scroll-to-top/build/block.json
 #: includes/public/blocks/scroll-to-top/src/block.json
 msgctxt "block keyword"
@@ -15812,6 +16279,8 @@ msgstr ""
 
 #: includes/public/blocks/button/build/block.json
 #: includes/public/blocks/button/src/block.json
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
 msgctxt "block keyword"
 msgid "cta"
 msgstr ""
@@ -15822,6 +16291,48 @@ msgstr ""
 #: includes/public/blocks/tab/src/block.json
 msgctxt "block keyword"
 msgid "click"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block title"
+msgid "Call to Action"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block description"
+msgid "A headline, a short line and one or two buttons, with an image, an icon or a background picture, to turn visitors into customers."
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block keyword"
+msgid "call to action"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block keyword"
+msgid "banner"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block keyword"
+msgid "promo"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block keyword"
+msgid "offer"
+msgstr ""
+
+#: includes/public/blocks/call-to-action/build/block.json
+#: includes/public/blocks/call-to-action/src/block.json
+msgctxt "block keyword"
+msgid "signup"
 msgstr ""
 
 #: includes/public/blocks/clients-logo-grid/build/block.json

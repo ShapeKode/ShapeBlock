@@ -140,6 +140,10 @@
 		min-width: 56px;
 		place-items: center;
 	}
+	/* The glyph box is exactly its font size, so it sits in the middle of the tab text. */
+	.shapeblock-tab-icon i {
+		line-height: 1;
+	}
 
 	.shapeblock-tab-contents .shapeblock-tab-content {
 		display: none;

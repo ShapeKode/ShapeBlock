@@ -4,7 +4,7 @@ Tags: gutenberg blocks, header footer builder, block editor, gutenberg, wordpres
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -62,42 +62,43 @@ ShapeBlock Pro adds **42+ more blocks** (**80+ blocks** with the free ones): 32 
 2. [Breadcrumb](https://shapekode.com/product/shapeblock/breadcrumb/) - Shows visitors where they are on the site.
 3. [Business Hours](https://shapekode.com/product/shapeblock/business-hours/) - Opening hours for each day, with today highlighted and an Open now or Closed now badge that follows the site time.
 4. [Button](https://shapekode.com/product/shapeblock/button/) - Buttons with icons, sizes and hover styles.
-5. [Client Logo](https://shapekode.com/product/shapeblock/client-logo/) - A grid of client or partner logos with links, grayscale and hover-swap.
-6. Column - A column inside a Row, with its own width per device.
-7. [Contact Info](https://shapekode.com/product/shapeblock/contact-info/) - Phone, email, address and more, each linked to the right app.
-8. [Countdown](https://shapekode.com/product/shapeblock/countdown/) - Counts down to a date and time.
-9. [Counter](https://shapekode.com/product/shapeblock/counter/) - Animated number counters.
-10. [Divider](https://shapekode.com/product/shapeblock/divider/) - Lines between sections, with text or an icon in them.
-11. [Drop Caps](https://shapekode.com/product/shapeblock/drop-caps/) - A paragraph that opens with a large first letter, in four styles, with optional columns.
-12. [Features List](https://shapekode.com/product/shapeblock/feature-list/) - Feature lists with icons.
-13. [Filterable List](https://shapekode.com/product/shapeblock/filterable-list/) - A list of links with icons, filter buttons, badges and a search box.
-14. [Google Map](https://shapekode.com/product/shapeblock/google-map/) - A Google map of one place or several, with a list of the places, directions links and a gray, dark or warm look.
-15. [Heading](https://shapekode.com/product/shapeblock/heading/) - Headings with typography, gradient and highlight options.
-16. [Hover Box](https://shapekode.com/product/shapeblock/hover-box/) - An image or icon in a circle or square that shows a title and description on hover.
-17. [Icon Box](https://shapekode.com/product/shapeblock/icon-box/) - Icon, heading and text together, in several layouts, with an optional button (text, icon or icon only).
-18. [Icon List](https://shapekode.com/product/shapeblock/icon-list/) - A list where each item gets its own icon.
-19. [Icon](https://shapekode.com/product/shapeblock/icon/) - A single icon with colour, size and link.
-20. [Image Carousel](https://shapekode.com/product/shapeblock/image-carousel/) - Several images at once, with centred slides and continuous scrolling.
-21. [Image Comparison](https://shapekode.com/product/shapeblock/image-comparison/) - Before / after images with a draggable handle, labels and several handle styles.
-22. [Isotope Filter](https://shapekode.com/product/shapeblock/isotope-filter/) - A filterable grid with category buttons and an optional search box.
-23. [Menu](https://shapekode.com/product/shapeblock/menu/) - Shows a WordPress navigation menu with layout, alignment and colour options.
-24. [Offcanvas](https://shapekode.com/product/shapeblock/offcanvas/) - Slide-in panels for menus, sidebars or extra content.
-25. Paragraph - Text with its own colour, typography per device, alignment and highlighted words.
-26. [Post Grid](https://shapekode.com/product/shapeblock/post-grid/) - Posts in grid layouts, with pagination.
-27. [Pricing Table](https://shapekode.com/product/shapeblock/pricing-table/) - Pricing plans with features, badges and a button.
-28. [Progress Bar](https://shapekode.com/product/shapeblock/progress-bar/) - Animated progress and skill bars.
-29. Row - A responsive row that holds Column blocks, boxed, full width or a custom width.
-30. [Scroll Top](https://shapekode.com/product/shapeblock/scroll-to-top/) - A back-to-top button.
-31. [Search](https://shapekode.com/product/shapeblock/search/) - A search field you can put anywhere.
-32. [Simple Gallery](https://shapekode.com/product/shapeblock/simple-gallery/) - An image gallery with spacing and column controls, and a popup with a choice of animations.
-33. [Slider](https://shapekode.com/product/shapeblock/slider/) - A full-width image slider with arrows, dots and autoplay.
-34. [Social Icon](https://shapekode.com/product/shapeblock/social-icon/) - Linked social icons, coloured all together or one by one.
-35. [Social Share](https://shapekode.com/product/shapeblock/social-share/) - Share buttons for the current page.
-36. [Sticky Stack](https://shapekode.com/product/shapeblock/sticky-stack/) - Cards that stick as you scroll and stack over one another.
-37. [Table](https://shapekode.com/product/shapeblock/table/) - Tables with styled headers, rows and cells.
-38. [Tabs](https://shapekode.com/product/shapeblock/tabs/) - Tabbed content with icons and a few tab styles to pick from.
-39. [Team Member](https://shapekode.com/product/shapeblock/team-member/) - Team members with photo, role and social links.
-40. [Testimonial](https://shapekode.com/product/shapeblock/testimonial/) - Testimonials in three styles, with ratings, quote icons and logos.
+5. [Call to Action](https://shapekode.com/product/shapeblock/call-to-action/) - A title, a short line and one or two buttons, in six layouts, with an image, an icon or a background picture.
+6. [Client Logo](https://shapekode.com/product/shapeblock/client-logo/) - A grid of client or partner logos with links, grayscale and hover-swap.
+7. Column - A column inside a Row, with its own width per device.
+8. [Contact Info](https://shapekode.com/product/shapeblock/contact-info/) - Phone, email, address and more, each linked to the right app.
+9. [Countdown](https://shapekode.com/product/shapeblock/countdown/) - Counts down to a date and time.
+10. [Counter](https://shapekode.com/product/shapeblock/counter/) - Animated number counters.
+11. [Divider](https://shapekode.com/product/shapeblock/divider/) - Lines between sections, with text or an icon in them.
+12. [Drop Caps](https://shapekode.com/product/shapeblock/drop-caps/) - A paragraph that opens with a large first letter, in four styles, with optional columns.
+13. [Features List](https://shapekode.com/product/shapeblock/feature-list/) - Feature lists with icons.
+14. [Filterable List](https://shapekode.com/product/shapeblock/filterable-list/) - A list of links with icons, filter buttons, badges and a search box.
+15. [Google Map](https://shapekode.com/product/shapeblock/google-map/) - A Google map of one place or several, with a list of the places, directions links and a gray, dark or warm look.
+16. [Heading](https://shapekode.com/product/shapeblock/heading/) - Headings with typography, gradient and highlight options.
+17. [Hover Box](https://shapekode.com/product/shapeblock/hover-box/) - An image or icon in a circle or square that shows a title and description on hover.
+18. [Icon Box](https://shapekode.com/product/shapeblock/icon-box/) - Icon, heading and text together, in several layouts, with an optional button (text, icon or icon only).
+19. [Icon List](https://shapekode.com/product/shapeblock/icon-list/) - A list where each item gets its own icon.
+20. [Icon](https://shapekode.com/product/shapeblock/icon/) - A single icon with colour, size and link.
+21. [Image Carousel](https://shapekode.com/product/shapeblock/image-carousel/) - Several images at once, with centred slides and continuous scrolling.
+22. [Image Comparison](https://shapekode.com/product/shapeblock/image-comparison/) - Before / after images with a draggable handle, labels and several handle styles.
+23. [Isotope Filter](https://shapekode.com/product/shapeblock/isotope-filter/) - A filterable grid with category buttons and an optional search box.
+24. [Menu](https://shapekode.com/product/shapeblock/menu/) - Shows a WordPress navigation menu with layout, alignment and colour options.
+25. [Offcanvas](https://shapekode.com/product/shapeblock/offcanvas/) - Slide-in panels for menus, sidebars or extra content.
+26. Paragraph - Text with its own colour, typography per device, alignment and highlighted words.
+27. [Post Grid](https://shapekode.com/product/shapeblock/post-grid/) - Posts in grid layouts, with pagination.
+28. [Pricing Table](https://shapekode.com/product/shapeblock/pricing-table/) - Pricing plans with features, badges and a button.
+29. [Progress Bar](https://shapekode.com/product/shapeblock/progress-bar/) - Animated progress and skill bars.
+30. Row - A responsive row that holds Column blocks, boxed, full width or a custom width.
+31. [Scroll Top](https://shapekode.com/product/shapeblock/scroll-to-top/) - A back-to-top button.
+32. [Search](https://shapekode.com/product/shapeblock/search/) - A search field you can put anywhere.
+33. [Simple Gallery](https://shapekode.com/product/shapeblock/simple-gallery/) - An image gallery with spacing and column controls, and a popup with a choice of animations.
+34. [Slider](https://shapekode.com/product/shapeblock/slider/) - A full-width image slider with arrows, dots and autoplay.
+35. [Social Icon](https://shapekode.com/product/shapeblock/social-icon/) - Linked social icons, coloured all together or one by one.
+36. [Social Share](https://shapekode.com/product/shapeblock/social-share/) - Share buttons for the current page.
+37. [Sticky Stack](https://shapekode.com/product/shapeblock/sticky-stack/) - Cards that stick as you scroll and stack over one another.
+38. [Table](https://shapekode.com/product/shapeblock/table/) - Tables with styled headers, rows and cells.
+39. [Tabs](https://shapekode.com/product/shapeblock/tabs/) - Tabbed content with icons and a few tab styles to pick from.
+40. [Team Member](https://shapekode.com/product/shapeblock/team-member/) - Team members with photo, role and social links.
+41. [Testimonial](https://shapekode.com/product/shapeblock/testimonial/) - Testimonials in three styles, with ratings, quote icons and logos.
 
 = Header & Footer Builder =
 
@@ -261,6 +262,14 @@ Not by default. See External services above.
 Deleting the plugin removes the options and cached data it created. Your Custom Templates, Theme Builder items and the blocks in your posts are your content, so they stay.
 
 == Changelog ==
+
+= 1.1.2 =
+* **New:** [Call to Action](https://shapekode.com/product/shapeblock/call-to-action/) block - a title, a short line and one or two buttons to turn visitors into customers, in six layouts: stacked, text beside the buttons, image left, image right, background picture with an overlay, and a card. Add an image or an icon, a small label above the title and a ribbon across the corner; link the whole box as well as each button (new tab and nofollow for each). Texts are typed right on the block; colours, gradients, typography, padding, alignment, content width, height, borders, shadows and a lift, zoom or grayscale hover effect, per device where it matters.
+* **Fixed:** Tabs - an icon next to the tab title now sits in the middle of the text instead of a few pixels low.
+* **Fixed:** Business Hours - a long time or note ("7:00 AM - 11:00 AM, pickup only") wraps onto a second line on phones instead of running off the screen.
+* **Fixed:** Menu - a menu with no mobile menu keeps its dropdowns inside the screen on phones, so the page no longer scrolls sideways.
+* **Fixed:** Paragraph - a letter spacing of 0 on highlighted words now applies, instead of keeping the paragraph's own spacing.
+* **Fixed:** Countdown - hours, minutes and seconds always show two digits (03, not 3), so the numbers stay the same width as they tick.
 
 = 1.1.1 =
 * **New:** [Divider](https://shapekode.com/product/shapeblock/divider/) block - a line between sections in seven styles (solid, double, dashed, dotted, wave, zigzag and slashes), painted with a colour or a gradient. Put text or an icon in the line, at the start, the middle or the end, and type the text right on the block. Width, alignment, weight, pattern size and spacing for each device; the icon can be plain, stacked or framed; the text gets its own colour, typography, background and rounded corners.

@@ -1,0 +1,71 @@
+// Call to Action: editor only.
+
+// The whole-box link would cover the texts that are edited on the preview.
+.wp-block-shapeblock-call-to-action .shapeblock-cta__link {
+	pointer-events: none;
+}
+
+.shapeblock-cta-layouts {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 8px;
+	margin-bottom: 8px;
+
+	button {
+		display: flex;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 6px;
+		padding: 10px;
+		border: 1px solid #ddd;
+		border-radius: 4px;
+		background: #fff;
+		color: #1e1e1e;
+		font-size: 12px;
+		cursor: pointer;
+
+		&.is-active {
+			border-color: var(--wp-admin-theme-color, #3858e9);
+			box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #3858e9);
+		}
+	}
+
+	.shapeblock-cta-layouts__sample {
+		display: block;
+		width: 100%;
+		height: 36px;
+		color: #1e1e1e;
+	}
+}
+
+.shapeblock-cta-note {
+	margin: 8px 0 12px;
+	color: #757575;
+	font-size: 12px;
+}
+
+.shapeblock-cta-subhead {
+	margin: 20px 0 4px;
+	font-size: 11px;
+	font-weight: 600;
+	text-transform: uppercase;
+}
+
+.shapeblock-cta-media {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-bottom: 16px;
+
+	img {
+		display: block;
+		width: 100%;
+		height: 120px;
+		border-radius: 4px;
+		object-fit: cover;
+	}
+}
+
+.shapeblock-cta-state .components-tab-panel__tabs {
+	margin-bottom: 12px;
+}
