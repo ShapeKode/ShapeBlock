@@ -1,0 +1,189 @@
+// Post List: the latest posts as a simple list. Per-device values come in as
+// custom properties from render.php.
+.shapeblock-post-list {
+	--sbpl-cols: 1;
+	--sbpl-gap: 18px;
+	--sbpl-img-w: 90px;
+	--sbpl-img-gap: 18px;
+	--sbpl-img-r: 8px;
+	--sbpl-ratio: 1/1;
+	--sbpl-divider: #e5e7eb;
+	--sbpl-item-r: 0px;
+	--sbpl-title-hover: var(--wp--preset--color--primary, #5933ff);
+	--sbpl-meta: #6b7280;
+	--sbpl-cat: var(--sb-term-color, var(--wp--preset--color--primary, #5933ff));
+	--sbpl-excerpt: #6b7280;
+	--sbpl-num: var(--wp--preset--color--primary, #5933ff);
+	--sbpl-num-size: 28px;
+
+	&__items {
+		display: grid;
+		grid-template-columns: repeat(var(--sbpl-cols), minmax(0, 1fr));
+		column-gap: calc(var(--sbpl-gap) * 2);
+		row-gap: var(--sbpl-gap);
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	&__item {
+		display: flex;
+		align-items: center;
+		gap: var(--sbpl-img-gap);
+		min-width: 0;
+		margin: 0;
+		border-radius: var(--sbpl-item-r);
+	}
+
+	&.has-item-bg &__item {
+		background: var(--sbpl-item-bg);
+	}
+
+	&.has-divider:not(.has-item-bg) &__item {
+		padding-bottom: var(--sbpl-gap);
+		border-bottom: 1px solid var(--sbpl-divider);
+	}
+
+	&.has-divider:not(.has-item-bg) &__item:last-child {
+		padding-bottom: 0;
+		border-bottom: 0;
+	}
+
+	&--image-right &__item {
+		flex-direction: row-reverse;
+	}
+
+	&__thumb {
+		display: block;
+		flex: 0 0 var(--sbpl-img-w);
+		width: var(--sbpl-img-w);
+		overflow: hidden;
+		border-radius: var(--sbpl-img-r);
+		line-height: 0;
+	}
+
+	&__img {
+		display: block;
+		width: 100%;
+		height: auto;
+		aspect-ratio: var(--sbpl-ratio);
+		object-fit: cover;
+		transition: transform 0.4s ease;
+	}
+
+	&.has-zoom &__item:hover &__img {
+		transform: scale(1.06);
+	}
+
+	&__body {
+		display: flex;
+		flex: 1 1 auto;
+		flex-direction: column;
+		gap: 6px;
+		min-width: 0;
+	}
+
+	// The parent class in front of the text parts, so a theme's own heading, paragraph and link colours do not win.
+	& &__meta {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 4px 0;
+		color: var(--sbpl-meta);
+		font-size: 13px;
+		line-height: 1.4;
+	}
+
+	&__sep {
+		width: 3px;
+		height: 3px;
+		margin: 0 9px;
+		border-radius: 50%;
+		background: currentColor;
+		opacity: 0.6;
+	}
+
+	& &__cat {
+		color: var(--sbpl-cat);
+		font-weight: 600;
+		text-decoration: none;
+
+		&:hover,
+		&:focus {
+			text-decoration: underline;
+		}
+	}
+
+	& &__title {
+		margin: 0;
+		font-size: 17px;
+		font-weight: 600;
+		line-height: 1.4;
+
+		a {
+			display: -webkit-box;
+			overflow: hidden;
+			color: inherit;
+			text-decoration: none;
+			transition: color 0.2s ease;
+			-webkit-box-orient: vertical;
+			-webkit-line-clamp: var(--sbpl-lines, none);
+			line-clamp: var(--sbpl-lines, none);
+		}
+
+		a:hover,
+		a:focus {
+			color: var(--sbpl-title-hover);
+		}
+	}
+
+	// A title colour only when one is chosen; otherwise the theme's heading colour stays.
+	&.has-title-color &__title {
+		color: var(--sbpl-title);
+	}
+
+	& &__excerpt {
+		margin: 2px 0 0;
+		color: var(--sbpl-excerpt);
+		font-size: 15px;
+		line-height: 1.6;
+	}
+
+	& &__num {
+		flex: 0 0 auto;
+		min-width: 1.6em;
+		color: var(--sbpl-num);
+		font-size: var(--sbpl-num-size);
+		font-weight: 700;
+		line-height: 1;
+		font-variant-numeric: tabular-nums;
+	}
+
+	&--numbered &__item,
+	&--text &__item {
+		align-items: flex-start;
+	}
+
+	&__empty {
+		margin: 0;
+		padding: 16px;
+		border: 1px dashed #c3c4c7;
+		border-radius: 6px;
+		color: #50575e;
+		font-size: 14px;
+	}
+}
+
+
+// With more than one column, every post in the last row drops its line, not only the very last one.
+@each $media, $prefix in ('(min-width: 1025px)': 'c', '(min-width: 768px) and (max-width: 1024px)': 'ct', '(max-width: 767px)': 'cm') {
+	@media #{$media} {
+		@each $k in 2, 3, 4 {
+			.shapeblock-post-list.has-divider.sbpl-#{$prefix}-#{$k}:not(.has-item-bg) .shapeblock-post-list__item:nth-child(#{$k}n + 1):nth-last-child(-n + #{$k}),
+			.shapeblock-post-list.has-divider.sbpl-#{$prefix}-#{$k}:not(.has-item-bg) .shapeblock-post-list__item:nth-child(#{$k}n + 1):nth-last-child(-n + #{$k}) ~ .shapeblock-post-list__item {
+				padding-bottom: 0;
+				border-bottom: 0;
+			}
+		}
+	}
+}

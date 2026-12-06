@@ -1,0 +1,188 @@
+// Categories picker: chips in a select-style field, a searchable list in the dropdown.
+$sb-accent: var(--wp-admin-theme-color, #3858e9);
+
+.shapeblock-catsel {
+	margin-bottom: 8px;
+}
+
+.shapeblock-catsel__label {
+	margin: 0 0 8px;
+	font-size: 11px;
+	font-weight: 500;
+	line-height: 1.4;
+	text-transform: uppercase;
+}
+
+.shapeblock-catsel__dropdown {
+	display: block;
+	width: 100%;
+}
+
+.shapeblock-catsel__field {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 40px;
+	padding: 5px 8px;
+	border: 1px solid #949494;
+	border-radius: 2px;
+	background: #fff;
+	cursor: pointer;
+
+	&:focus,
+	&.is-open {
+		border-color: $sb-accent;
+		box-shadow: 0 0 0 0.5px $sb-accent;
+		outline: none;
+	}
+}
+
+.shapeblock-catsel__chips {
+	display: flex;
+	flex: 1;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.shapeblock-catsel__chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	padding: 2px 2px 2px 8px;
+	border-radius: 2px;
+	background: #f0f0f0;
+	color: #1e1e1e;
+	font-size: 12px;
+	line-height: 20px;
+}
+
+.shapeblock-catsel__chip-x {
+	display: inline-flex;
+	padding: 2px;
+	border: 0;
+	border-radius: 2px;
+	background: none;
+	color: #757575;
+	cursor: pointer;
+
+	&:hover,
+	&:focus {
+		background: #ddd;
+		color: #cc1818;
+	}
+}
+
+.shapeblock-catsel__placeholder {
+	flex: 1;
+	padding-left: 4px;
+	color: #757575;
+	font-size: 13px;
+}
+
+.shapeblock-catsel__arrow {
+	flex: none;
+	margin-left: auto;
+}
+
+.shapeblock-catsel__popover .components-popover__content {
+	width: 248px;
+}
+
+.shapeblock-catsel__menu {
+	padding: 8px;
+}
+
+.shapeblock-catsel__search {
+	width: 100%;
+	min-height: 32px;
+	padding: 4px 8px;
+	border: 1px solid #949494;
+	border-radius: 2px;
+	font-size: 13px;
+
+	&:focus {
+		border-color: $sb-accent;
+		box-shadow: 0 0 0 0.5px $sb-accent;
+		outline: none;
+	}
+}
+
+.shapeblock-catsel__actions {
+	display: flex;
+	justify-content: space-between;
+	margin: 6px 0;
+
+	button {
+		padding: 2px 0;
+		border: 0;
+		background: none;
+		color: $sb-accent;
+		font-size: 12px;
+		cursor: pointer;
+
+		&:disabled {
+			color: #949494;
+			cursor: default;
+		}
+	}
+}
+
+.shapeblock-catsel__options {
+	max-height: 220px;
+	margin: 0;
+	padding: 0;
+	overflow-y: auto;
+	list-style: none;
+
+	li {
+		margin: 0;
+	}
+}
+
+.shapeblock-catsel__option {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	width: 100%;
+	padding: 7px 6px;
+	border: 0;
+	border-radius: 2px;
+	background: none;
+	color: #1e1e1e;
+	font-size: 13px;
+	text-align: left;
+	cursor: pointer;
+
+	&:hover,
+	&:focus {
+		background: #f0f0f0;
+		outline: none;
+	}
+
+	&.is-selected {
+		color: $sb-accent;
+		font-weight: 500;
+	}
+}
+
+.shapeblock-catsel__check {
+	display: inline-flex;
+	flex: none;
+	width: 16px;
+}
+
+.shapeblock-catsel__name {
+	flex: 1;
+}
+
+.shapeblock-catsel__count {
+	color: #757575;
+	font-size: 12px;
+	font-weight: 400;
+}
+
+.shapeblock-catsel__empty {
+	margin: 8px 6px;
+	color: #757575;
+	font-size: 12px;
+}

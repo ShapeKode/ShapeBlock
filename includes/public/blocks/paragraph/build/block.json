@@ -5,7 +5,7 @@
   "version": "1.0.5",
   "title": "Paragraph",
   "category": "shapeblock",
-  "description": "A paragraph of text with its own typography, colour, alignment and highlighted words, set per device.",
+  "description": "A paragraph of text with its own typography, color, alignment and highlighted words, set per device.",
   "keywords": [
     "paragraph",
     "text",

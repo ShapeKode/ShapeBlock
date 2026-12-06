@@ -102,7 +102,7 @@ class Builder_Render {
 		}
 		// Rules written for the site wrapper also reach the editor canvas.
 		$css = preg_replace( '/\.wp-site-blocks(?![\w-])/', ':is(.wp-site-blocks, .editor-styles-wrapper)', $css );
-		$css = str_ireplace( '</style', '', $css );
+		$css = wp_strip_all_tags( $css );
 
 		wp_register_style( 'shapeblock-editor-content-css', false, array(), SHAPEBLOCK_VERSION );
 		wp_enqueue_style( 'shapeblock-editor-content-css' );
@@ -116,11 +116,15 @@ class Builder_Render {
 	 * @return string
 	 */
 	private static function style_text( $content ) {
-		if ( ! is_string( $content ) || false === stripos( $content, '<style' ) ) {
+		if ( ! is_string( $content ) || '' === $content ) {
 			return '';
 		}
-		preg_match_all( '#<style[^>]*>(.*?)</style>#is', $content, $m );
-		return implode( "\n", $m[1] );
+		$css       = array();
+		$processor = new \WP_HTML_Tag_Processor( $content );
+		while ( $processor->next_tag( array( 'tag_name' => 'STYLE' ) ) ) {
+			$css[] = $processor->get_modifiable_text();
+		}
+		return implode( "\n", $css );
 	}
 
 	/**

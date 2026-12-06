@@ -34,6 +34,12 @@ class Blocks {
                 'description' => __( 'Posts in a customizable grid.', 'shapeblock' ),
                 'iconClass'   => 'shapeblock-icon-post-grid',
             ],
+            [
+                'title'       => __( 'Post List', 'shapeblock' ),
+                'id'          => 'post-list',
+                'description' => __( 'Your latest posts as a simple list, with thumbnails, dates and categories.', 'shapeblock' ),
+                'iconClass'   => 'shapeblock-icon-post-grid',
+            ],
              [
                 'title'       => __( 'Row', 'shapeblock' ),
                 'id'          => 'layout-row',
@@ -85,7 +91,7 @@ class Blocks {
             [
                 'title'       => __( 'Paragraph', 'shapeblock' ),
                 'id'          => 'paragraph',
-                'description' => __( 'Text with its own typography, colour and highlights, per device.', 'shapeblock' ),
+                'description' => __( 'Text with its own typography, color and highlights, per device.', 'shapeblock' ),
                 'iconClass'    => 'shapeblock-icon-heading',
             ],
             [
@@ -318,6 +324,7 @@ class Blocks {
             'scroll-to-top'     => 'header-footer',
             'social-icon'       => 'header-footer',
             'post-grid'         => 'posts',
+            'post-list'         => 'posts',
             'social-share'      => 'posts',
         );
 

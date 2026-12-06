@@ -1,4 +1,4 @@
-import { __ } from '@wordpress/i18n';
+import { __, _n, sprintf } from '@wordpress/i18n';
 import { useEffect, useRef, useState, useCallback, createPortal } from '@wordpress/element';
 import ServerSideRender from '../../custom-components/ServerRender';
 import {
@@ -225,8 +225,11 @@ export default function Edit({ attributes, setAttributes, clientId }) {
 				</MediaUploadCheck>
 				{hasImages && (
 					<p style={{ marginTop: '8px' }}>
-						{galleryImages.length}{' '}
-						{__('image(s) selected.', 'shapeblock')}
+						{sprintf(
+							/* translators: %d: number of selected images. */
+							_n('%d image selected.', '%d images selected.', galleryImages.length, 'shapeblock'),
+							galleryImages.length
+						)}
 					</p>
 				)}
 

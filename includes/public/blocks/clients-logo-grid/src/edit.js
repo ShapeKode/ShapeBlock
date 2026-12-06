@@ -1,4 +1,4 @@
-import { __ } from '@wordpress/i18n';
+import { __, _n, sprintf } from '@wordpress/i18n';
 import { useEffect } from '@wordpress/element';
 import { useSelect } from '@wordpress/data';
 import ServerSideRender from '../../custom-components/ServerRender';
@@ -100,7 +100,8 @@ const ICON_TRASH = SVG('M9 3v1H4v2h16V4h-5V3H9zM6 7l1 13h10l1-13H6zm4 2h1v9h-1V9
 const ICON_ADD = SVG('M11 5v6H5v2h6v6h2v-6h6v-2h-6V5z');
 const ICON_COPY = SVG('M5 4h10v2H7v10H5V4zM9 8h10v12H9V8zm2 2v8h6v-8h-6z');
 
-const COLS = ['1', '2', '3', '4', '5', '6'].map((n) => ({ label: `${n} ${n === '1' ? 'Column' : 'Columns'}`, value: n }));
+// translators: %d: number of columns.
+const COLS = ['1', '2', '3', '4', '5', '6'].map((n) => ({ label: sprintf(_n('%d Column', '%d Columns', Number(n), 'shapeblock'), Number(n)), value: n }));
 
 const STATE_TABS = [
 	{ name: 'normal', title: __('Normal', 'shapeblock') },

@@ -1,6 +1,6 @@
 {
     "name": "shapeblock",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "description": "Build tooling for the ShapeBlock WordPress plugin. Every generated file the plugin ships is produced by one of the scripts below from the sources in src/ and includes/public/blocks/*/src/.",
     "license": "GPL-2.0-or-later",
     "private": true,
@@ -32,6 +32,7 @@
         "start:divider": "wp-scripts start --webpack-src-dir=includes/public/blocks/divider/src --output-path=includes/public/blocks/divider/build",
         "start:contactInfo": "wp-scripts start --webpack-src-dir=includes/public/blocks/contact-info/src --output-path=includes/public/blocks/contact-info/build",
         "start:callToAction": "wp-scripts start --webpack-src-dir=includes/public/blocks/call-to-action/src --output-path=includes/public/blocks/call-to-action/build",
+        "start:postList": "wp-scripts start --webpack-src-dir=includes/public/blocks/post-list/src --output-path=includes/public/blocks/post-list/build",
         "start:table": "wp-scripts start --webpack-src-dir=includes/public/blocks/table/src --output-path=includes/public/blocks/table/build",
         "start:socialShare": "wp-scripts start --webpack-src-dir=includes/public/blocks/social-share/src --output-path=includes/public/blocks/social-share/build",
         "start:socialIcon": "wp-scripts start --webpack-src-dir=includes/public/blocks/social-icon/src --output-path=includes/public/blocks/social-icon/build",
@@ -69,6 +70,7 @@
         "build:divider": "wp-scripts build --webpack-src-dir=includes/public/blocks/divider/src --output-path=includes/public/blocks/divider/build",
         "build:contactInfo": "wp-scripts build --webpack-src-dir=includes/public/blocks/contact-info/src --output-path=includes/public/blocks/contact-info/build",
         "build:callToAction": "wp-scripts build --webpack-src-dir=includes/public/blocks/call-to-action/src --output-path=includes/public/blocks/call-to-action/build",
+        "build:postList": "wp-scripts build --webpack-src-dir=includes/public/blocks/post-list/src --output-path=includes/public/blocks/post-list/build",
         "build:table": "wp-scripts build --webpack-src-dir=includes/public/blocks/table/src --output-path=includes/public/blocks/table/build",
         "build:socialShare": "wp-scripts build --webpack-src-dir=includes/public/blocks/social-share/src --output-path=includes/public/blocks/social-share/build",
         "build:socialIcon": "wp-scripts build --webpack-src-dir=includes/public/blocks/social-icon/src --output-path=includes/public/blocks/social-icon/build",

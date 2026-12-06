@@ -230,7 +230,7 @@ class Helper {
 	 *
 	 * Block attributes are stored as free text, so a value can carry anything a
 	 * user (or an imported template) put there. A value that could terminate the
-	 * declaration, the rule or the style element element, open a comment, or invoke a
+	 * declaration, the rule or the style element, open a comment, or invoke a
 	 * script URL is rejected outright rather than escaped — there is no escaping
 	 * that makes arbitrary text safe inside a stylesheet.
 	 *

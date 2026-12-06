@@ -1258,7 +1258,8 @@ class Template_Library {
 		}
 
 		$data = self::send( $request );
-		if ( ! is_wp_error( $data ) ) {
+		// Search results are not stored: every typed search would otherwise add its own transient.
+		if ( ! is_wp_error( $data ) && empty( $query['search'] ) ) {
 			set_transient( $key, $data, self::CACHE_TTL );
 		}
 		return $data;

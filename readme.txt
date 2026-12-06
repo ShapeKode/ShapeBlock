@@ -4,7 +4,7 @@ Tags: gutenberg blocks, header footer builder, block editor, gutenberg, wordpres
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,102 +85,27 @@ ShapeBlock Pro adds **42+ more blocks** (**80+ blocks** with the free ones): 32 
 25. [Offcanvas](https://shapekode.com/product/shapeblock/offcanvas/) - Slide-in panels for menus, sidebars or extra content.
 26. Paragraph - Text with its own colour, typography per device, alignment and highlighted words.
 27. [Post Grid](https://shapekode.com/product/shapeblock/post-grid/) - Posts in grid layouts, with pagination.
-28. [Pricing Table](https://shapekode.com/product/shapeblock/pricing-table/) - Pricing plans with features, badges and a button.
-29. [Progress Bar](https://shapekode.com/product/shapeblock/progress-bar/) - Animated progress and skill bars.
-30. Row - A responsive row that holds Column blocks, boxed, full width or a custom width.
-31. [Scroll Top](https://shapekode.com/product/shapeblock/scroll-to-top/) - A back-to-top button.
-32. [Search](https://shapekode.com/product/shapeblock/search/) - A search field you can put anywhere.
-33. [Simple Gallery](https://shapekode.com/product/shapeblock/simple-gallery/) - An image gallery with spacing and column controls, and a popup with a choice of animations.
-34. [Slider](https://shapekode.com/product/shapeblock/slider/) - A full-width image slider with arrows, dots and autoplay.
-35. [Social Icon](https://shapekode.com/product/shapeblock/social-icon/) - Linked social icons, coloured all together or one by one.
-36. [Social Share](https://shapekode.com/product/shapeblock/social-share/) - Share buttons for the current page.
-37. [Sticky Stack](https://shapekode.com/product/shapeblock/sticky-stack/) - Cards that stick as you scroll and stack over one another.
-38. [Table](https://shapekode.com/product/shapeblock/table/) - Tables with styled headers, rows and cells.
-39. [Tabs](https://shapekode.com/product/shapeblock/tabs/) - Tabbed content with icons and a few tab styles to pick from.
-40. [Team Member](https://shapekode.com/product/shapeblock/team-member/) - Team members with photo, role and social links.
-41. [Testimonial](https://shapekode.com/product/shapeblock/testimonial/) - Testimonials in three styles, with ratings, quote icons and logos.
+28. [Post List](https://shapekode.com/product/shapeblock/post-list/) - Your latest posts as a simple list, with thumbnails, dates and categories.
+29. [Pricing Table](https://shapekode.com/product/shapeblock/pricing-table/) - Pricing plans with features, badges and a button.
+30. [Progress Bar](https://shapekode.com/product/shapeblock/progress-bar/) - Animated progress and skill bars.
+31. Row - A responsive row that holds Column blocks, boxed, full width or a custom width.
+32. [Scroll Top](https://shapekode.com/product/shapeblock/scroll-to-top/) - A back-to-top button.
+33. [Search](https://shapekode.com/product/shapeblock/search/) - A search field you can put anywhere.
+34. [Simple Gallery](https://shapekode.com/product/shapeblock/simple-gallery/) - An image gallery with spacing and column controls, and a popup with a choice of animations.
+35. [Slider](https://shapekode.com/product/shapeblock/slider/) - A full-width image slider with arrows, dots and autoplay.
+36. [Social Icon](https://shapekode.com/product/shapeblock/social-icon/) - Linked social icons, coloured all together or one by one.
+37. [Social Share](https://shapekode.com/product/shapeblock/social-share/) - Share buttons for the current page.
+38. [Sticky Stack](https://shapekode.com/product/shapeblock/sticky-stack/) - Cards that stick as you scroll and stack over one another.
+39. [Table](https://shapekode.com/product/shapeblock/table/) - Tables with styled headers, rows and cells.
+40. [Tabs](https://shapekode.com/product/shapeblock/tabs/) - Tabbed content with icons and a few tab styles to pick from.
+41. [Team Member](https://shapekode.com/product/shapeblock/team-member/) - Team members with photo, role and social links.
+42. [Testimonial](https://shapekode.com/product/shapeblock/testimonial/) - Testimonials in three styles, with ratings, quote icons and logos.
 
 = Header & Footer Builder =
 
 **Build your header and footer in the block editor** - no child theme and no PHP. Then pick where each one shows up with **display conditions**: Entire Site, Front Page, All Pages, All Posts, All Archives, Search Results, 404 Page, or specific pages and posts. Any condition can be set to Include or Exclude.
 
 It **works with classic and block themes**. Pages that match none of your conditions keep the theme's own header and footer. There's also a Custom Block type you can place anywhere with the `[shapeblock_builder]` shortcode.
-
-= ShapeBlock Pro =
-
-Everything above is free and stays free. ShapeBlock Pro is a separate add-on that works on top of this plugin. It adds 42+ blocks (32 Pro blocks, 8 animation blocks and 3 WooCommerce blocks), 2 builders and 9+ extensions.
-
-**Pro Blocks (32)**
-
-1. [Advanced Accordion](https://shapekode.com/product/shapeblock/advanced-accordion/) - sections that hold any blocks.
-2. [Advanced Button](https://shapekode.com/product/shapeblock/advanced-button/) - buttons with eight hover animations.
-3. [Advanced Data Table](https://shapekode.com/product/shapeblock/advanced-data-table/) - sort, search and page through a table.
-4. [Clients Logo Slider](https://shapekode.com/product/shapeblock/clients-logo-slider/) - logos in a carousel or endless marquee.
-5. [Comparison Table](https://shapekode.com/product/shapeblock/comparison-table/) - plans side by side with ticks and prices.
-6. [Flip Box](https://shapekode.com/product/shapeblock/flip-box/) - a box that turns over on hover.
-7. [Hero Slider](https://shapekode.com/product/shapeblock/hero-slider/) - full-width slides with heading and buttons.
-8. [Image Hotspot](https://shapekode.com/product/shapeblock/image-hotspot/) - markers on an image that open popups.
-9. [Marquee](https://shapekode.com/product/shapeblock/marquee/) - text, logos, icons or any blocks moving in an endless line.
-10. [Masonry Gallery](https://shapekode.com/product/shapeblock/masonry-gallery/) - photos packed into tight columns.
-11. [Mega Menu](https://shapekode.com/product/shapeblock/mega-menu/) - wide dropdown panels built from blocks.
-12. [Post Carousel](https://shapekode.com/product/shapeblock/post-carousel/) - posts as cards in a slider.
-13. [Price Menu](https://shapekode.com/product/shapeblock/price-menu/) - names, prices and short descriptions.
-14. [Rating](https://shapekode.com/product/shapeblock/rating/) - stars, a score and a short note.
-15. [Table of Contents](https://shapekode.com/product/shapeblock/table-of-contents/) - a list of the page headings that marks the section on screen.
-16. [Team Member Carousel](https://shapekode.com/product/shapeblock/team-carousel/) - your team in a sliding row.
-17. [Testimonial Slider](https://shapekode.com/product/shapeblock/testimonial-slider/) - customer reviews with stars, photos and logos, in four layouts.
-18. [Timeline](https://shapekode.com/product/shapeblock/timeline/) - a story step by step along a line.
-19. [Video Player](https://shapekode.com/product/shapeblock/video-player/) - YouTube, Vimeo or your own video, inline or popup.
-20. [Post Title](https://shapekode.com/product/shapeblock/theme-builder/) - the title of every post (Theme Builder).
-21. [Featured Image](https://shapekode.com/product/shapeblock/theme-builder/) - the featured image of every post (Theme Builder).
-22. [Post Content](https://shapekode.com/product/shapeblock/theme-builder/) - the text and blocks of every post (Theme Builder).
-23. [Post Excerpt](https://shapekode.com/product/shapeblock/theme-builder/) - a short summary of every post (Theme Builder).
-24. [Post Meta](https://shapekode.com/product/shapeblock/theme-builder/) - author, date, categories and comments (Theme Builder).
-25. [Post Categories / Tags](https://shapekode.com/product/shapeblock/theme-builder/) - the terms of every post (Theme Builder).
-26. [Author Box](https://shapekode.com/product/shapeblock/theme-builder/) - the author with photo and bio (Theme Builder).
-27. [Post Pagination](https://shapekode.com/product/shapeblock/theme-builder/) - links to the previous and next post (Theme Builder).
-28. [Post Comments](https://shapekode.com/product/shapeblock/theme-builder/) - comments and the comment form (Theme Builder).
-29. [Related Posts](https://shapekode.com/product/shapeblock/theme-builder/) - more posts from the same category (Theme Builder).
-30. [Archive Title](https://shapekode.com/product/shapeblock/theme-builder/) - the title of blog and category pages (Theme Builder).
-31. [Archive Description](https://shapekode.com/product/shapeblock/theme-builder/) - the description of a category or tag (Theme Builder).
-32. [Archive Posts](https://shapekode.com/product/shapeblock/theme-builder/) - the posts of a blog, category or search page (Theme Builder).
-
-**Animation Blocks (8)**
-
-1. [Animation Title](https://shapekode.com/product/shapeblock/animation-title/) - rotating words, drawn highlights and entrance effects.
-2. [Animation Text](https://shapekode.com/product/shapeblock/animation-text/) - text that comes in letter by letter.
-3. [Typewriter Effect](https://shapekode.com/product/shapeblock/typewriter-effect/) - words that type themselves.
-4. [Rotating Text](https://shapekode.com/product/shapeblock/rotating-text/) - text turning in a circle.
-5. [Scroll Text](https://shapekode.com/product/shapeblock/scroll-text/) - big text that slides as you scroll.
-6. [Image Reveal Effect](https://shapekode.com/product/shapeblock/image-reveal-effect/) - an image uncovered by a curtain.
-7. [Image Scroll Trigger](https://shapekode.com/product/shapeblock/image-scroll-trigger/) - an image that zooms or moves on scroll.
-8. [Horizontal Scroll](https://shapekode.com/product/shapeblock/horizontal-scroll/) - a row that moves sideways on scroll.
-
-**WooCommerce Blocks (3)** - need WooCommerce
-
-1. [Product Grid](https://shapekode.com/product/shapeblock/product-grid/) - your products in a grid.
-2. [Product Carousel](https://shapekode.com/product/shapeblock/product-carousel/) - your products in a slider.
-3. [WooCommerce Builder](https://shapekode.com/product/shapeblock/woocommerce-builder/) - product, shop, cart and checkout pages from 15 blocks.
-
-**Builders & Extensions (11)**
-
-1. [Theme Builder](https://shapekode.com/product/shapeblock/theme-builder/) - Single Post, Page, Archive, Search and 404 templates.
-2. [Popup Builder](https://shapekode.com/product/shapeblock/popup-builder/) - popups built with blocks, on load, scroll, exit or click.
-3. [Motion Effects](https://shapekode.com/product/shapeblock/motion-effects/) - entrance, scroll and mouse animations for any block.
-4. [Display Conditions](https://shapekode.com/product/shapeblock/display-conditions/) - show or hide blocks by user, date, page or device.
-5. [Parallax Background](https://shapekode.com/product/shapeblock/parallax-background/) - a row background that moves slower than the page.
-6. [Copy Style](https://shapekode.com/product/shapeblock/copy-style/) - copy one block's look and paste it on others.
-7. [Preloader](https://shapekode.com/product/shapeblock/preloader/) - a loading screen, with your own logo.
-8. [Scroll to Top](https://shapekode.com/product/shapeblock/scroll-to-top-button/) - a back-to-top button on every page.
-9. [Smooth Scrolling](https://shapekode.com/product/shapeblock/smooth-scrolling/) - gliding scroll and a styled scrollbar.
-10. [Custom Cursor](https://shapekode.com/product/shapeblock/custom-cursor/) - a dot and ring that follow the mouse.
-11. [Custom Code](https://shapekode.com/product/shapeblock/custom-code/) - code in the header, after the opening body tag or in the footer, such as Google Analytics or a live chat.
-
-Also in Pro: [Post Grid Filter](https://shapekode.com/product/shapeblock/post-grid-filter/) adds category tabs, Load More and infinite scroll to the free Post Grid.
-
-= Get ShapeBlock Pro =
-
-**[Upgrade to ShapeBlock Pro](https://shapekode.com/product/shapeblock/pricing/)**
 
 == External services ==
 
@@ -192,11 +117,11 @@ Only after you turn it on under **ShapeBlock > General**: font files load from G
 
 = Appsero (only if you allow it) =
 
-Only if you click **Allow**: once a week your site sends api.appsero.com its URL and name, the admin email, first and last name, the WordPress, PHP and MySQL versions, locale, theme, the number of users and of active and inactive plugins, and the server IP (looked up from icanhazip.com). Without Allow nothing is sent, except a deactivation reason you type, and only when you click **Submit & Deactivate**. [Appsero Privacy Policy](https://appsero.com/privacy-policy/), [icanhazip FAQ](https://major.io/icanhazip-com-faq/).
+Only if you click **Allow**: once a week your site sends api.appsero.com its URL and name, the admin email, first and last name, the WordPress, PHP and MySQL versions, locale, theme, the number of users and of active and inactive plugins, and the server IP (looked up from icanhazip.com). Without Allow nothing is sent, except a deactivation reason you type, and only when you click **Submit & Deactivate**; that request carries an anonymous hash of your site address so it can be counted once. [Appsero Privacy Policy](https://appsero.com/privacy-policy/), [icanhazip FAQ](https://major.io/icanhazip-com-faq/).
 
 = ShapeBlock template library (only when you open it) =
 
-Only when you open **Templates** in the block editor or **ShapeBlock > Templates**: your site asks the ShapeBlock template server (https://shapekode.com/product/shapeblock/demo-template/) for the list of templates and their preview images and, when you insert or import one, its block content. Importing a whole template can also download its demo content file (blog posts, media, menus) and its settings from the same server. The requests are made by your server and send your site's address (as the request origin). If **Copy images to Media Library** is ticked, the template's images are downloaded from the same server. Live previews open the template's demo site in your browser. By ShapeKode: [Terms of Service](https://shapekode.com/terms-of-conditions/), [Privacy Policy](https://shapekode.com/privacy-policy/).
+Only when you open **Templates** in the block editor or **ShapeBlock > Templates**: your site asks the ShapeBlock template server (https://shapekode.com/product/shapeblock/demo-template/) for the list of templates and their preview images and, when you insert or import one, its block content. Importing a whole template can also download its demo content file (blog posts, media, menus) and its settings from the same server. The requests are made by your server and send your site's address (in the user agent WordPress adds to every request). If **Copy images to Media Library** is ticked, the template's images are downloaded from the same server. Live previews open the template's demo site in your browser. By ShapeKode: [Terms of Service](https://shapekode.com/terms-of-conditions/), [Privacy Policy](https://shapekode.com/privacy-policy/).
 
 = Gravatar (Post Grid author picture) =
 
@@ -204,11 +129,15 @@ When a Post Grid shows the author picture, it loads from Gravatar, which receive
 
 = Google Maps (Google Map block) =
 
-On a page with a Google Map block, the map loads from Google Maps, which receives the visitor's IP (with Load on Click, only after the visitor clicks). By Google LLC: [Terms of Service](https://maps.google.com/help/terms_maps/), [Privacy Policy](https://policies.google.com/privacy).
+On a page with a Google Map block, the map loads from Google Maps, which receives the visitor's IP (with Load on Click, only after the visitor clicks). Its **Get directions** link and the Contact Info block's address link open Google Maps only when a visitor clicks them. By Google LLC: [Terms of Service](https://maps.google.com/help/terms_maps/), [Privacy Policy](https://policies.google.com/privacy).
 
 = Social Share and Social Icon links =
 
-Plain links to Facebook, X (Twitter), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit and the other networks you add; nothing is sent until a visitor clicks one, and then that network receives the page address and title.
+Plain links to Facebook, X (Twitter), LinkedIn, Pinterest, WhatsApp, Telegram, Reddit and the other networks you add; nothing is sent until a visitor clicks one, and then that network receives the page address and title under its own terms and privacy policy.
+
+= WhatsApp links (Contact Info and Social Share) =
+
+The Contact Info block's WhatsApp number and the Social Share WhatsApp button are plain links to wa.me / api.whatsapp.com; nothing is sent until a visitor clicks, and then WhatsApp receives the number or the shared page address. By WhatsApp LLC: [Terms of Service](https://www.whatsapp.com/legal/terms-of-service), [Privacy Policy](https://www.whatsapp.com/legal/privacy-policy).
 
 == Source code and build process ==
 
@@ -262,6 +191,9 @@ Not by default. See External services above.
 Deleting the plugin removes the options and cached data it created. Your Custom Templates, Theme Builder items and the blocks in your posts are your content, so they stay.
 
 == Changelog ==
+
+= 1.1.3 =
+* **New:** [Post List](https://shapekode.com/product/shapeblock/post-list/) block - your latest posts as a simple list: a thumbnail on the left or right, text only or numbered, with the category, the date and an optional author and excerpt. Pick the categories, the order and how many posts; one to four columns, the image width and shape, title lines cut to fit, a line between posts, colours and typography per device. The post being read is left out of its own list.
 
 = 1.1.2 =
 * **New:** [Call to Action](https://shapekode.com/product/shapeblock/call-to-action/) block - a title, a short line and one or two buttons to turn visitors into customers, in six layouts: stacked, text beside the buttons, image left, image right, background picture with an overlay, and a card. Add an image or an icon, a small label above the title and a ribbon across the corner; link the whole box as well as each button (new tab and nofollow for each). Texts are typed right on the block; colours, gradients, typography, padding, alignment, content width, height, borders, shadows and a lift, zoom or grayscale hover effect, per device where it matters.
