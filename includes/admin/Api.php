@@ -562,7 +562,7 @@ class Api {
         return array_merge( $defaults, $saved );
     }
 
-    private function sanitize_color( $value ) {
+    public function sanitize_color( $value ) {
         $value = is_string( $value ) ? trim( $value ) : '';
         if ( $value === '' ) {
             return '';
@@ -612,7 +612,7 @@ class Api {
         return array_merge( $defaults, $saved );
     }
 
-    private function sanitize_css_length( $value ) {
+    public function sanitize_css_length( $value ) {
         $value = is_string( $value ) ? trim( $value ) : (string) $value;
         if ( $value === '' ) {
             return '';

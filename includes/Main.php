@@ -82,6 +82,10 @@ class Main {
         Extension\ThemeBuilder\Page_Template::instance();
         Frontend\Meta_Description::instance();
 
+        // MCP server (ShapeBlock > MCP Server): lets AI clients such as Claude
+        // connect with the site URL alone. Off until an administrator turns it on.
+        Mcp\Mcp::boot();
+
         // Procedural files (define functions / run bootstrap code — not autoloadable).
         require_once SHAPEBLOCK_PL_PATH . 'includes/admin/post-types.php';
         require_once SHAPEBLOCK_PL_PATH . 'includes/public/scripts.php';
