@@ -1,0 +1,543 @@
+/* ShapeBlock > MCP Server, and Users > ShapeBlock AI connections */
+.shapeblock-mcp {
+	--sb-mcp-accent: #2271b1;
+	--sb-mcp-accent-soft: #f0f6fc;
+	--sb-mcp-border: #dcdcde;
+	--sb-mcp-muted: #646970;
+	--sb-mcp-soft: #f6f7f7;
+}
+
+/* Flex and grid rules below must not undo the hidden attribute. */
+.shapeblock-mcp [hidden] {
+	display: none !important;
+}
+
+.shapeblock-mcp > .description {
+	max-width: 760px;
+}
+
+/* Cards */
+.shapeblock-mcp-card {
+	background: #fff;
+	border: 1px solid var(--sb-mcp-border);
+	border-radius: 8px;
+	margin: 16px 0;
+	overflow: hidden;
+}
+
+.shapeblock-mcp-card-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	padding: 16px 20px;
+	background: var(--sb-mcp-soft);
+	border-bottom: 1px solid var(--sb-mcp-border);
+}
+
+.shapeblock-mcp-card-head h2 {
+	margin: 0;
+	font-size: 15px;
+}
+
+.shapeblock-mcp-card-head p {
+	margin: 4px 0 0;
+	color: var(--sb-mcp-muted);
+}
+
+.shapeblock-mcp-card-body {
+	padding: 20px;
+}
+
+.shapeblock-mcp-card-body h3 {
+	margin: 24px 0 8px;
+	font-size: 14px;
+}
+
+.shapeblock-mcp-card-body > h3:first-child {
+	margin-top: 0;
+}
+
+/* Advanced: a card that folds open */
+.shapeblock-mcp-advanced > summary {
+	cursor: pointer;
+	list-style: none;
+}
+
+.shapeblock-mcp-advanced > summary::-webkit-details-marker {
+	display: none;
+}
+
+.shapeblock-mcp-advanced > summary::after {
+	content: "\f140";
+	font: normal 20px/1 dashicons;
+	color: var(--sb-mcp-muted);
+}
+
+.shapeblock-mcp-advanced[open] > summary::after {
+	content: "\f142";
+}
+
+.shapeblock-mcp-advanced:not([open]) > summary {
+	border-bottom: 0;
+}
+
+/* On / off */
+.shapeblock-mcp-status {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	flex-wrap: wrap;
+}
+
+.shapeblock-mcp-status {
+	gap: 16px;
+	flex-wrap: nowrap;
+}
+
+.shapeblock-mcp-status strong {
+	font-size: 15px;
+	vertical-align: middle;
+}
+
+.shapeblock-mcp-status .shapeblock-mcp-badge {
+	margin-left: 6px;
+	vertical-align: middle;
+}
+
+.shapeblock-mcp-status p {
+	margin: 4px 0 0;
+	color: var(--sb-mcp-muted);
+}
+
+/* On / off switch: a submit button that looks like a toggle */
+.shapeblock-mcp-switch {
+	position: relative;
+	flex: 0 0 auto;
+	width: 52px;
+	height: 28px;
+	padding: 0;
+	border: 0;
+	border-radius: 14px;
+	background: #8c8f94;
+	cursor: pointer;
+	transition: background-color 0.15s ease;
+}
+
+.shapeblock-mcp-switch[aria-checked="true"] {
+	background: #00a32a;
+}
+
+.shapeblock-mcp-switch-thumb {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 22px;
+	height: 22px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+	transition: transform 0.15s ease;
+}
+
+.shapeblock-mcp-switch[aria-checked="true"] .shapeblock-mcp-switch-thumb {
+	transform: translateX(24px);
+}
+
+.shapeblock-mcp-switch:hover {
+	filter: brightness(0.95);
+}
+
+.shapeblock-mcp-switch:focus-visible {
+	outline: 2px solid var(--sb-mcp-accent);
+	outline-offset: 2px;
+}
+
+.shapeblock-mcp-badge {
+	display: inline-block;
+	padding: 2px 10px;
+	border-radius: 10px;
+	font-weight: 600;
+	font-size: 12px;
+}
+
+.shapeblock-mcp-badge.is-on {
+	background: #edfaef;
+	color: #008a20;
+}
+
+.shapeblock-mcp-badge.is-off {
+	background: #f0f0f1;
+	color: #50575e;
+}
+
+/* Small labels and tags */
+.shapeblock-mcp-label {
+	margin: 18px 0 6px;
+	font-size: 11px;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--sb-mcp-muted);
+}
+
+.shapeblock-mcp-tag {
+	display: inline-block;
+	margin-left: 6px;
+	padding: 1px 7px;
+	border-radius: 4px;
+	background: #f0f0f1;
+	color: #50575e;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 18px;
+	vertical-align: middle;
+}
+
+.shapeblock-mcp-tag.is-green {
+	background: #edfaef;
+	color: #008a20;
+}
+
+/* Web apps / Editors & CLI switch */
+.shapeblock-mcp-segmented {
+	display: inline-flex;
+	gap: 4px;
+	padding: 4px;
+	background: #fff;
+	border: 1px solid var(--sb-mcp-border);
+	border-radius: 8px;
+}
+
+.shapeblock-mcp-segmented [role="tab"] {
+	padding: 8px 16px;
+	border: 0;
+	border-radius: 6px;
+	background: transparent;
+	color: #1d2327;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.shapeblock-mcp-segmented [role="tab"]:hover {
+	color: var(--sb-mcp-accent);
+}
+
+.shapeblock-mcp-segmented [role="tab"][aria-selected="true"] {
+	background: var(--sb-mcp-accent);
+	color: #fff;
+}
+
+.shapeblock-mcp [role="tab"]:focus-visible {
+	outline: 2px solid var(--sb-mcp-accent);
+	outline-offset: 1px;
+}
+
+/* With the switch working, each view names itself through it. */
+.shapeblock-mcp.is-tabbed .shapeblock-mcp-view-title {
+	display: none;
+}
+
+.shapeblock-mcp-view + .shapeblock-mcp-view {
+	margin-top: 24px;
+}
+
+/* Web app cards */
+.shapeblock-mcp-app-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+	gap: 16px;
+}
+
+.shapeblock-mcp-app {
+	padding: 16px 18px;
+	border: 1px solid var(--sb-mcp-border);
+	border-radius: 8px;
+}
+
+.shapeblock-mcp-app-head {
+	display: flex;
+	gap: 12px;
+	align-items: flex-start;
+}
+
+.shapeblock-mcp-app-head strong {
+	font-size: 15px;
+}
+
+.shapeblock-mcp-app-head p {
+	margin: 2px 0 0;
+	color: var(--sb-mcp-muted);
+}
+
+.shapeblock-mcp-app-icon {
+	display: inline-flex;
+	flex: 0 0 auto;
+	align-items: center;
+	justify-content: center;
+	width: 36px;
+	height: 36px;
+	border: 1px solid var(--sb-mcp-border);
+	border-radius: 8px;
+	background: #fff;
+	box-sizing: border-box;
+}
+
+.shapeblock-mcp-app-icon svg {
+	display: block;
+}
+
+/* Numbered steps */
+.shapeblock-mcp-steps {
+	margin: 14px 0 0;
+	padding: 0;
+	list-style: none;
+	counter-reset: sb-mcp-step;
+}
+
+.shapeblock-mcp-steps li {
+	position: relative;
+	margin: 0 0 10px;
+	padding-left: 34px;
+	line-height: 22px;
+	counter-increment: sb-mcp-step;
+}
+
+.shapeblock-mcp-steps li::before {
+	content: counter(sb-mcp-step);
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 22px;
+	height: 22px;
+	border-radius: 5px;
+	background: var(--sb-mcp-accent-soft);
+	color: var(--sb-mcp-accent);
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 22px;
+	text-align: center;
+}
+
+/* Editors & CLI: tool list on the left, its setup on the right */
+.shapeblock-mcp-clients.is-tabbed {
+	display: grid;
+	grid-template-columns: 260px minmax(0, 1fr);
+	gap: 24px;
+}
+
+.shapeblock-mcp-client-nav {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	padding-right: 24px;
+	border-right: 1px solid var(--sb-mcp-border);
+}
+
+.shapeblock-mcp-client-nav .shapeblock-mcp-label {
+	margin-top: 0;
+}
+
+.shapeblock-mcp-client-nav [role="tab"] {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 10px;
+	border: 0;
+	border-left: 3px solid transparent;
+	border-radius: 6px;
+	background: transparent;
+	color: #1d2327;
+	font-size: 14px;
+	text-align: left;
+	cursor: pointer;
+}
+
+.shapeblock-mcp-client-nav [role="tab"] .shapeblock-mcp-app-icon {
+	width: 28px;
+	height: 28px;
+	border-radius: 6px;
+}
+
+.shapeblock-mcp-client-nav [role="tab"] .shapeblock-mcp-app-icon svg {
+	width: 16px;
+	height: 16px;
+}
+
+.shapeblock-mcp-tab-name {
+	flex: 1;
+}
+
+.shapeblock-mcp-client-nav [role="tab"]:hover {
+	background: var(--sb-mcp-soft);
+}
+
+.shapeblock-mcp-client-nav [role="tab"][aria-selected="true"] {
+	background: var(--sb-mcp-accent-soft);
+	border-left-color: var(--sb-mcp-accent);
+	font-weight: 600;
+}
+
+.shapeblock-mcp-client-panel + .shapeblock-mcp-client-panel {
+	margin-top: 32px;
+}
+
+.shapeblock-mcp-clients.is-tabbed .shapeblock-mcp-client-panel + .shapeblock-mcp-client-panel {
+	margin-top: 0;
+}
+
+/* Copy fields: the value in a code box with the button inside */
+.shapeblock-mcp-copy {
+	display: flex;
+	gap: 8px;
+	align-items: flex-start;
+	margin: 6px 0;
+	padding: 6px 6px 6px 4px;
+	background: #fff;
+	border: 1px solid var(--sb-mcp-border);
+	border-radius: 6px;
+}
+
+.shapeblock-mcp-copy .large-text {
+	flex: 1;
+	min-width: 0;
+	border: 0;
+	box-shadow: none;
+	background: transparent;
+	font-family: Consolas, Monaco, monospace;
+	font-size: 13px;
+	resize: vertical;
+}
+
+.shapeblock-mcp-copy .large-text:focus {
+	box-shadow: none;
+	outline: 0;
+}
+
+.shapeblock-mcp-copy:focus-within {
+	border-color: var(--sb-mcp-accent);
+	box-shadow: 0 0 0 1px var(--sb-mcp-accent);
+}
+
+.shapeblock-mcp-copy-button.button {
+	display: inline-flex;
+	flex: 0 0 auto;
+	align-items: center;
+	gap: 4px;
+}
+
+.wp-core-ui .shapeblock-mcp .shapeblock-mcp-copy-button .dashicons {
+	font-size: 16px;
+	width: 16px;
+	height: 16px;
+	line-height: 16px;
+	align-self: center;
+}
+
+/* Reachability checks */
+.shapeblock-mcp-checks {
+	margin: 0 0 20px;
+}
+
+.shapeblock-mcp-checks li {
+	margin: 0 0 6px;
+	padding: 8px 12px;
+	border-left: 4px solid #72aee6;
+	border-radius: 4px;
+	background: var(--sb-mcp-soft);
+}
+
+.shapeblock-mcp-checks li.is-success {
+	border-color: #00a32a;
+	background: #edfaef;
+}
+
+.shapeblock-mcp-checks li.is-warning {
+	border-color: #dba617;
+	background: #fcf9e8;
+}
+
+.shapeblock-mcp-checks li.is-error {
+	border-color: #d63638;
+	background: #fcf0f1;
+}
+
+/* Connected applications */
+.shapeblock-mcp-empty {
+	padding: 24px 0;
+	text-align: center;
+}
+
+.shapeblock-mcp-empty .dashicons {
+	display: block;
+	width: 44px;
+	height: 44px;
+	margin: 0 auto 10px;
+	border-radius: 10px;
+	background: var(--sb-mcp-soft);
+	color: var(--sb-mcp-muted);
+	font-size: 24px;
+	line-height: 44px;
+}
+
+.shapeblock-mcp-empty strong {
+	font-size: 14px;
+}
+
+.shapeblock-mcp-empty p {
+	margin: 6px auto 0;
+	max-width: 420px;
+	color: var(--sb-mcp-muted);
+}
+
+.shapeblock-mcp-card-body > .widefat {
+	border-radius: 6px;
+}
+
+/* Advanced */
+.shapeblock-mcp-token-form {
+	display: flex;
+	gap: 8px;
+	align-items: center;
+	flex-wrap: wrap;
+}
+
+.shapeblock-mcp .notice.inline {
+	margin: 12px 0;
+}
+
+@media screen and (max-width: 782px) {
+	.shapeblock-mcp-app-grid {
+		grid-template-columns: 1fr;
+	}
+
+	.shapeblock-mcp-clients.is-tabbed {
+		grid-template-columns: 1fr;
+	}
+
+	.shapeblock-mcp-client-nav {
+		padding: 0 0 16px;
+		border-right: 0;
+		border-bottom: 1px solid var(--sb-mcp-border);
+	}
+}
+
+/* Link to the application's own connector screen */
+.shapeblock-mcp-app-link {
+	margin: 4px 0 0;
+}
+
+.wp-core-ui .shapeblock-mcp .shapeblock-mcp-app-link .button {
+	display: inline-flex;
+	align-items: center;
+	gap: 4px;
+}
+
+.wp-core-ui .shapeblock-mcp .shapeblock-mcp-app-link .dashicons {
+	width: 16px;
+	height: 16px;
+	font-size: 16px;
+	line-height: 16px;
+}
