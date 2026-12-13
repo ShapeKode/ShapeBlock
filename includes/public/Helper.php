@@ -127,6 +127,37 @@ class Helper {
 	private static $used_block_ids = [];
 
 	/**
+	 * The link that makes a whole Row or Column clickable: an empty link laid
+	 * over the box (style.scss). Links, buttons and fields inside the box stay
+	 * on top of it and keep working.
+	 *
+	 * @param array $attributes Block attributes (linkUrl, linkTarget, linkNofollow, linkLabel).
+	 * @return string Link markup, or an empty string when no link is set.
+	 */
+	public static function box_link_html( $attributes ) {
+		$url = isset( $attributes['linkUrl'] ) ? trim( (string) $attributes['linkUrl'] ) : '';
+		if ( '' === $url || '' === esc_url( $url ) ) {
+			return '';
+		}
+		$rel = [];
+		if ( ! empty( $attributes['linkTarget'] ) ) {
+			$rel[] = 'noopener';
+			$rel[] = 'noreferrer';
+		}
+		if ( ! empty( $attributes['linkNofollow'] ) ) {
+			$rel[] = 'nofollow';
+		}
+		$label = isset( $attributes['linkLabel'] ) ? trim( sanitize_text_field( (string) $attributes['linkLabel'] ) ) : '';
+		return sprintf(
+			'<a class="shapeblock-box-link" href="%1$s"%2$s%3$s aria-label="%4$s"></a>',
+			esc_url( $url ),
+			! empty( $attributes['linkTarget'] ) ? ' target="_blank"' : '',
+			$rel ? ' rel="' . esc_attr( implode( ' ', $rel ) ) . '"' : '',
+			esc_attr( '' !== $label ? $label : $url )
+		);
+	}
+
+	/**
 	 * A block id that no other block on this page has used yet.
 	 *
 	 * A duplicated or copy-pasted block keeps the original's blockId, so both

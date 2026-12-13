@@ -1,0 +1,453 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "shapeblock/alert-box",
+  "version": "1.0.0",
+  "title": "Alert Box",
+  "category": "shapeblock",
+  "description": "A short notice for information, success, a warning or an error, with an icon, a button and a close button.",
+  "keywords": [
+    "alert",
+    "notice",
+    "message",
+    "info",
+    "warning",
+    "success",
+    "error"
+  ],
+  "example": {},
+  "supports": {
+    "html": false
+  },
+  "textdomain": "shapeblock",
+  "editorScript": "file:./index.js",
+  "viewScript": "file:./view.js",
+  "render": "file:./render.php",
+  "attributes": {
+    "advPadding": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "advPaddingTablet": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "advPaddingMobile": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "advMargin": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "advMarginTablet": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "advMarginMobile": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "advBgColor": {
+      "type": "string",
+      "default": ""
+    },
+    "advBgGradient": {
+      "type": "string",
+      "default": ""
+    },
+    "advPosition": {
+      "type": "string",
+      "default": ""
+    },
+    "advHAlign": {
+      "type": "string",
+      "default": ""
+    },
+    "advVAlign": {
+      "type": "string",
+      "default": ""
+    },
+    "advTop": {
+      "type": "string",
+      "default": ""
+    },
+    "advTopTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "advTopMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "advRight": {
+      "type": "string",
+      "default": ""
+    },
+    "advRightTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "advRightMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "advBottom": {
+      "type": "string",
+      "default": ""
+    },
+    "advBottomTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "advBottomMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "advLeft": {
+      "type": "string",
+      "default": ""
+    },
+    "advLeftTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "advLeftMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "advWidth": {
+      "type": "string",
+      "default": ""
+    },
+    "advWidthTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "advWidthMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "advZIndex": {
+      "type": "string",
+      "default": ""
+    },
+    "hideDesktop": {
+      "type": "boolean",
+      "default": false
+    },
+    "hideTablet": {
+      "type": "boolean",
+      "default": false
+    },
+    "hideMobile": {
+      "type": "boolean",
+      "default": false
+    },
+    "blockId": {
+      "type": "string",
+      "default": ""
+    },
+    "type": {
+      "type": "string",
+      "default": "info"
+    },
+    "design": {
+      "type": "string",
+      "default": "soft"
+    },
+    "showIcon": {
+      "type": "boolean",
+      "default": true
+    },
+    "icon": {
+      "type": "string",
+      "default": ""
+    },
+    "iconPosition": {
+      "type": "string",
+      "default": "left"
+    },
+    "iconView": {
+      "type": "string",
+      "default": "plain"
+    },
+    "title": {
+      "type": "string",
+      "default": "Heads up!"
+    },
+    "titleTag": {
+      "type": "string",
+      "default": "h4"
+    },
+    "text": {
+      "type": "string",
+      "default": "Write a short message here. Click any text on the preview to change it."
+    },
+    "btnText": {
+      "type": "string",
+      "default": ""
+    },
+    "btnUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "btnNewTab": {
+      "type": "boolean",
+      "default": false
+    },
+    "btnNofollow": {
+      "type": "boolean",
+      "default": false
+    },
+    "btnStyle": {
+      "type": "string",
+      "default": "link"
+    },
+    "btnPosition": {
+      "type": "string",
+      "default": "below"
+    },
+    "dismissible": {
+      "type": "boolean",
+      "default": true
+    },
+    "remember": {
+      "type": "string",
+      "default": "none"
+    },
+    "rememberDays": {
+      "type": "string",
+      "default": "7"
+    },
+    "align": {
+      "type": "string",
+      "default": ""
+    },
+    "alignTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "alignMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "maxWidth": {
+      "type": "string",
+      "default": ""
+    },
+    "maxWidthTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "maxWidthMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "gap": {
+      "type": "string",
+      "default": ""
+    },
+    "gapTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "gapMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "iconSize": {
+      "type": "string",
+      "default": ""
+    },
+    "iconSizeTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "iconSizeMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "titleSpacing": {
+      "type": "string",
+      "default": ""
+    },
+    "titleSpacingTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "titleSpacingMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "radius": {
+      "type": "string",
+      "default": ""
+    },
+    "radiusTablet": {
+      "type": "string",
+      "default": ""
+    },
+    "radiusMobile": {
+      "type": "string",
+      "default": ""
+    },
+    "padding": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "paddingTablet": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "paddingMobile": {
+      "type": "object",
+      "default": {
+        "top": "",
+        "right": "",
+        "bottom": "",
+        "left": ""
+      }
+    },
+    "accentColor": {
+      "type": "string",
+      "default": ""
+    },
+    "background": {
+      "type": "string",
+      "default": ""
+    },
+    "backgroundGradient": {
+      "type": "string",
+      "default": ""
+    },
+    "border": {
+      "type": "object",
+      "default": {}
+    },
+    "boxShadow": {
+      "type": "object",
+      "default": {}
+    },
+    "iconColor": {
+      "type": "string",
+      "default": ""
+    },
+    "iconBg": {
+      "type": "string",
+      "default": ""
+    },
+    "titleColor": {
+      "type": "string",
+      "default": ""
+    },
+    "textColor": {
+      "type": "string",
+      "default": ""
+    },
+    "linkColor": {
+      "type": "string",
+      "default": ""
+    },
+    "closeColor": {
+      "type": "string",
+      "default": ""
+    },
+    "btnColor": {
+      "type": "string",
+      "default": ""
+    },
+    "btnBg": {
+      "type": "string",
+      "default": ""
+    },
+    "btnHoverColor": {
+      "type": "string",
+      "default": ""
+    },
+    "btnHoverBg": {
+      "type": "string",
+      "default": ""
+    },
+    "btnRadius": {
+      "type": "string",
+      "default": ""
+    },
+    "titleTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "titleTypographyTablet": {
+      "type": "object",
+      "default": {}
+    },
+    "titleTypographyMobile": {
+      "type": "object",
+      "default": {}
+    },
+    "textTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "textTypographyTablet": {
+      "type": "object",
+      "default": {}
+    },
+    "textTypographyMobile": {
+      "type": "object",
+      "default": {}
+    },
+    "btnTypography": {
+      "type": "object",
+      "default": {}
+    },
+    "btnTypographyTablet": {
+      "type": "object",
+      "default": {}
+    },
+    "btnTypographyMobile": {
+      "type": "object",
+      "default": {}
+    }
+  }
+}

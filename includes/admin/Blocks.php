@@ -173,6 +173,12 @@ class Blocks {
                 'iconClass'    => 'shapeblock-icon-button',
             ],
             [
+                'title'       => __( 'Alert Box', 'shapeblock' ),
+                'id'          => 'alert-box',
+                'description' => __( 'A short notice for info, success, a warning or an error, with a close button.', 'shapeblock' ),
+                'iconClass'    => 'shapeblock-icon-iconbox',
+            ],
+            [
                 'title'       => __( 'Divider', 'shapeblock' ),
                 'id'          => 'divider',
                 'description' => __( 'A line between sections, with text or an icon in it.', 'shapeblock' ),
@@ -317,6 +323,7 @@ class Blocks {
             'divider'           => 'content',
             'contact-info'      => 'content',
             'call-to-action'    => 'content',
+            'alert-box'         => 'content',
             'menu'              => 'header-footer',
             'search'            => 'header-footer',
             'breadcrumb'        => 'header-footer',

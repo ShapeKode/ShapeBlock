@@ -55,3 +55,34 @@
 		transition: none;
 	}
 }
+
+/*
+ * Link on the whole box: an empty link laid over it (Helper::box_link_html()).
+ * The content sits above the link and lets clicks through to it, except on
+ * links, buttons, fields and media, which keep their own click.
+ */
+:where(.shapeblock-column.has-box-link) {
+    position: relative;
+}
+
+.shapeblock-column.has-box-link > .shapeblock-box-link {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+}
+
+.shapeblock-column.has-box-link > .shapeblock-box-link:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: -2px;
+}
+
+.shapeblock-column.has-box-link > .shapeblock-column__inner {
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+
+    :where(a, button, input, select, textarea, label, summary, video, audio, iframe, [role="button"], [tabindex]) {
+        pointer-events: auto;
+    }
+}

@@ -42,6 +42,7 @@ import BorderControl from '../../custom-components/BorderControl';
 import BoxShadowControls from '../../custom-components/BoxShadowControls';
 import ResponsiveWrapper from '../../custom-components/ResponsiveWrapper';
 import AdvancedControls from '../../custom-components/AdvancedControls';
+import BoxLinkPanel from '../../custom-components/BoxLinkPanel';
 
 import { LAYOUT_PRESETS, presetTemplate, getPresetById } from './presets';
 import { buildRowEditorCss } from './style-utils';
@@ -228,6 +229,8 @@ export default function Edit({ attributes, setAttributes, clientId }) {
                     __nextHasNoMarginBottom
                 />
             </PanelBody>
+
+            <BoxLinkPanel attributes={attributes} setAttributes={setAttributes} />
 
             <PanelBody title={__('Responsive', 'shapeblock')} initialOpen={false}>
                 <ToggleControl

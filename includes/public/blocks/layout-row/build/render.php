@@ -366,6 +366,9 @@ if ( $cols_tablet )  $classes[] = 'has-tablet-columns';
 if ( $cols_mobile )  $classes[] = 'has-mobile-columns';
 if ( ! empty( $attributes['isSticky'] ) ) $classes[] = 'is-sticky';
 if ( '' !== $overlay ) $classes[] = 'has-overlay';
+// A link set on the box makes the whole box clickable.
+$box_link = \ShapeBlock\Frontend\Helper::box_link_html( $attributes );
+if ( '' !== $box_link ) $classes[] = 'has-box-link';
 if ( ! empty( $attributes['hideDesktop'] ) ) $classes[] = 'shapeblock-hide-desktop';
 if ( ! empty( $attributes['hideTablet'] ) )  $classes[] = 'shapeblock-hide-tablet';
 if ( ! empty( $attributes['hideMobile'] ) )  $classes[] = 'shapeblock-hide-mobile';
@@ -393,13 +396,15 @@ $wrapper_attrs = get_block_wrapper_attributes( $wrapper_args );
 
 // Output row with inner content.
 printf(
-    '<%1$s %2$s><div class="shapeblock-layout-row__inner">%3$s</div></%1$s>',
+    '<%1$s %2$s><div class="shapeblock-layout-row__inner">%3$s</div>%4$s</%1$s>',
     tag_escape( $tag ),
     wp_kses_post( $wrapper_attrs ),
     // The inner blocks, already rendered by WordPress, escaped against the
     // shared template allowlist - see the note in the Column block.
     // Any CSS the inner blocks carry in their markup is kept (see move_block_css()).
-    wp_kses( \ShapeBlock\Frontend\Helper::move_block_css( $content, $style_handle ), \ShapeBlock\Frontend\Helper::template_allowed_html() )
+    wp_kses( \ShapeBlock\Frontend\Helper::move_block_css( $content, $style_handle ), \ShapeBlock\Frontend\Helper::template_allowed_html() ),
+    // The box link (Helper::box_link_html()), escaped again for this spot.
+    wp_kses( $box_link, [ 'a' => [ 'class' => true, 'href' => true, 'target' => true, 'rel' => true, 'aria-label' => true ] ] )
 );
 
 } )( $attributes, $content, $block );

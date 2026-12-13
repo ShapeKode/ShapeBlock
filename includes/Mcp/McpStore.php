@@ -9,6 +9,13 @@ namespace ShapeBlock\Mcp;
 
 defined( 'ABSPATH' ) || exit;
 
+// The credentials live in the plugin's own table, which WordPress has no API
+// for, so it is reached through $wpdb. Its rows are not kept in the object
+// cache on purpose: a revoked or rotated token has to stop working at once,
+// and a cached row could still let it in. Values go through prepare() or the
+// insert(), update() and delete() helpers.
+// phpcs:disable WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching
+
 /**
  * Keeps every MCP credential in its own row.
  *

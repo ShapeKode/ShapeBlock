@@ -522,7 +522,11 @@ class Insights {
      * @return bool
      */
     private function is_valid_request() {
-        return isset( $_GET['_wpnonce'] ) && wp_verify_nonce( sanitize_key( wp_unslash( $_GET['_wpnonce'] ) ), '_wpnonce' );
+        if ( ! isset( $_GET['_wpnonce'] ) || ! wp_verify_nonce( sanitize_key( wp_unslash( $_GET['_wpnonce'] ) ), '_wpnonce' ) ) {
+            return false;
+        }
+
+        return true;
     }
 
     /**
@@ -560,9 +564,11 @@ class Insights {
      * @return bool
      */
     private function is_tracker_request( $key ) {
-        return isset( $_GET['_wpnonce'], $_GET[ $key ] )
-            && wp_verify_nonce( sanitize_key( wp_unslash( $_GET['_wpnonce'] ) ), '_wpnonce' )
-            && 'true' === sanitize_text_field( wp_unslash( $_GET[ $key ] ) );
+        if ( ! isset( $_GET['_wpnonce'], $_GET[ $key ] ) || ! wp_verify_nonce( sanitize_key( wp_unslash( $_GET['_wpnonce'] ) ), '_wpnonce' ) ) {
+            return false;
+        }
+
+        return 'true' === sanitize_text_field( wp_unslash( $_GET[ $key ] ) );
     }
 
     /**

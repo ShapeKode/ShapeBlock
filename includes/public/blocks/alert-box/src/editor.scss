@@ -1,0 +1,45 @@
+// Alert Box: editor only.
+
+// The close button is for visitors.
+.wp-block-shapeblock-alert-box .shapeblock-alert__close {
+	pointer-events: none;
+}
+
+.shapeblock-alert-picker {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 8px;
+	margin-bottom: 16px;
+
+	button {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		padding: 10px;
+		border: 1px solid #ddd;
+		border-radius: 4px;
+		background: #fff;
+		color: #1e1e1e;
+		font-size: 12px;
+		text-align: left;
+		cursor: pointer;
+
+		&.is-active {
+			border-color: var(--wp-admin-theme-color, #3858e9);
+			box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #3858e9);
+		}
+	}
+
+	.shapeblock-alert-picker__dot {
+		flex: none;
+		width: 12px;
+		height: 12px;
+		border-radius: 50%;
+	}
+}
+
+.shapeblock-alert-note {
+	margin: 8px 0 12px;
+	color: #757575;
+	font-size: 12px;
+}
