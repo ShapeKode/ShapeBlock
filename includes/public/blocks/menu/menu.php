@@ -267,21 +267,32 @@ function shapeblock_menu_is_current_url( $url ) {
 	if ( ! is_string( $url ) || '' === $url || '#' === $url[0] || is_admin() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
 		return false;
 	}
+	// With plain permalinks (?cat=3, ?page_id=7) the query string is the address, so it is compared too.
+	static $plain = null;
 	static $current = null;
 	if ( null === $current ) {
 		global $wp;
+		$plain   = '' === (string) get_option( 'permalink_structure' );
 		$request = ( $wp instanceof WP ) ? $wp->request : '';
 		$current = home_url( '/' . ltrim( (string) $request, '/' ) );
+		if ( $plain && isset( $_SERVER['QUERY_STRING'] ) ) {
+			$current .= '?' . sanitize_text_field( wp_unslash( $_SERVER['QUERY_STRING'] ) );
+		}
 	}
-	$normalize = function ( $u ) {
+	$normalize = function ( $u ) use ( $plain ) {
 		$parts = wp_parse_url( $u );
 		if ( empty( $parts['host'] ) ) {
 			$parts = wp_parse_url( home_url( '/' . ltrim( $u, '/' ) ) );
 		}
-		$host = isset( $parts['host'] ) ? strtolower( $parts['host'] ) : '';
-		$port = isset( $parts['port'] ) ? ':' . $parts['port'] : '';
-		$path = isset( $parts['path'] ) ? untrailingslashit( $parts['path'] ) : '';
-		return $host . $port . $path;
+		$host  = isset( $parts['host'] ) ? strtolower( $parts['host'] ) : '';
+		$port  = isset( $parts['port'] ) ? ':' . $parts['port'] : '';
+		$path  = isset( $parts['path'] ) ? untrailingslashit( $parts['path'] ) : '';
+		$query = array();
+		if ( $plain && ! empty( $parts['query'] ) ) {
+			wp_parse_str( $parts['query'], $query );
+			ksort( $query );
+		}
+		return $host . $port . $path . ( $query ? '?' . http_build_query( $query ) : '' );
 	};
 	return $normalize( $url ) === $normalize( $current );
 }

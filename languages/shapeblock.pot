@@ -15,7 +15,7 @@ msgstr ""
 "X-Domain: shapeblock\n"
 
 #. Plugin Name of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 #: includes/public/blocks/blocks.php:924
 #: includes/public/blocks/pricing-table/pricing-table.php:130
 #: includes/public/blocks/alert-box/build/index.js:1
@@ -51,22 +51,22 @@ msgid "ShapeBlock"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "https://shapekode.com/product/shapeblock/"
 msgstr ""
 
 #. Description of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "A library of 80+ Gutenberg blocks with Pro - sliders, carousels, grids, tabs, counters and more - with full styling and per-device controls."
 msgstr ""
 
 #. Author of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "ShapeKode"
 msgstr ""
 
 #. Author URI of the plugin
-#: D:\WordPress\Wpall\easy-elements-for-gutenberg\app\public\wp-content\plugins\shapeblock\shapeblock.php
+#: shapeblock.php
 msgid "https://profiles.wordpress.org/shapekode22/"
 msgstr ""
 

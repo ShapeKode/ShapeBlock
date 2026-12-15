@@ -560,23 +560,24 @@ final class McpOAuthController {
 	 * @return void
 	 */
 	private function page_styles() {
-		?>
-<style>
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f0f0f1;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1d2327}
-.sb-card{background:#fff;max-width:440px;width:calc(100% - 32px);padding:32px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
-h1{font-size:20px;line-height:1.3;margin:0 0 16px}
-.sb-site{margin:0 0 8px;color:#646970;font-size:13px}
-.sb-target strong{word-break:break-all}
-.sb-warn{background:#fcf9e8;border-left:4px solid #dba617;padding:8px 12px}
-.sb-perms{padding-left:20px}
-.sb-write{display:block;margin:12px 0}
-.sb-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:24px}
-button{font:inherit;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid #2271b1}
-.sb-primary{background:#2271b1;color:#fff}
-.sb-secondary{background:#fff;color:#2271b1}
-.sb-note{color:#646970;font-size:13px;margin-top:24px}
-</style>
-		<?php
+		$css = 'body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f0f0f1;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1d2327}'
+			. '.sb-card{background:#fff;max-width:440px;width:calc(100% - 32px);padding:32px;border-radius:8px;box-shadow:0 1px 3px rgba(0,0,0,.08)}'
+			. 'h1{font-size:20px;line-height:1.3;margin:0 0 16px}'
+			. '.sb-site{margin:0 0 8px;color:#646970;font-size:13px}'
+			. '.sb-target strong{word-break:break-all}'
+			. '.sb-warn{background:#fcf9e8;border-left:4px solid #dba617;padding:8px 12px}'
+			. '.sb-perms{padding-left:20px}'
+			. '.sb-write{display:block;margin:12px 0}'
+			. '.sb-actions{display:flex;gap:8px;justify-content:flex-end;margin-top:24px}'
+			. 'button{font:inherit;padding:8px 18px;border-radius:4px;cursor:pointer;border:1px solid #2271b1}'
+			. '.sb-primary{background:#2271b1;color:#fff}'
+			. '.sb-secondary{background:#fff;color:#2271b1}'
+			. '.sb-note{color:#646970;font-size:13px;margin-top:24px}';
+
+		// A handle with no file: WordPress prints the tag around the inline CSS.
+		wp_register_style( 'shapeblock-mcp-oauth', false, array(), SHAPEBLOCK_VERSION );
+		wp_add_inline_style( 'shapeblock-mcp-oauth', $css );
+		wp_print_styles( 'shapeblock-mcp-oauth' );
 	}
 
 	/**
