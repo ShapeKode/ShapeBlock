@@ -252,7 +252,12 @@ $allowed_inline = $H::inline_allowed_html();
 						<?php if ( $show_label && '' !== trim( $label ) ) : ?>
 							<span class="shapeblock-ci__label"><?php echo wp_kses( $label, $allowed_inline ); ?></span>
 						<?php endif; ?>
-						<span class="shapeblock-ci__value"><?php echo wp_kses( nl2br( $value ), $allowed_inline ); ?></span>
+						<?php if ( in_array( $type, array( 'phone', 'whatsapp' ), true ) ) : ?>
+							<?php // A phone number reads left to right on a right-to-left page too: "+1 (555) 014", not "014 (555) 1+". ?>
+							<span class="shapeblock-ci__value"><bdi dir="ltr"><?php echo wp_kses( nl2br( $value ), $allowed_inline ); ?></bdi></span>
+						<?php else : ?>
+							<span class="shapeblock-ci__value"><?php echo wp_kses( nl2br( $value ), $allowed_inline ); ?></span>
+						<?php endif; ?>
 					</span>
 				<?php if ( '' !== $href ) : ?></a><?php else : ?></div><?php endif; ?>
 			</li>

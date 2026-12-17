@@ -192,6 +192,10 @@ if ( ! empty( $attributes['itemOverlayBackgroundGradient'] ) ) {
 $content_padding_responsive = ['desktop' => [], 'tablet' => [], 'mobile' => []];
 \ShapeBlock\Frontend\Helper::add_responsive_vars($attributes, $content_padding_responsive, 'contentPadding', '', ['top'=>'padding-top','right'=>'padding-right','bottom'=>'padding-bottom','left'=>'padding-left'], true);
 \ShapeBlock\Frontend\Helper::add_responsive_vars($attributes, $content_padding_responsive, 'contentTextAlign', 'text-align', [], false);
+// The default "left" means where the text starts, so it follows a right-to-left page.
+if ( isset( $content_padding_responsive['desktop']['text-align'] ) && 'left' === $content_padding_responsive['desktop']['text-align'] ) {
+    $content_padding_responsive['desktop']['text-align'] = 'start';
+}
 
 // Title
 $title_responsive = ['desktop' => [], 'tablet' => [], 'mobile' => []];

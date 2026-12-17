@@ -225,7 +225,12 @@ $align_css = function ( $align ) use ( $icon_pos ) {
 };
 
 // Card: normal / hover.
-$card = array_merge( $align_css( $card_align ), $bg( 'cardBg', 'cardBgGradient' ), $dims( $attributes['cardRadius'] ?? [], 'radius' ), $dims( $attributes['cardPadding'] ?? [], 'padding' ), $shadow( $attributes['cardShadow'] ?? [] ) );
+$card = $align_css( $card_align );
+// The default "left" means where the text starts, so it follows a right-to-left page.
+if ( 'left' === $card_align ) {
+	$card['text-align'] = 'start';
+}
+$card = array_merge( $card, $bg( 'cardBg', 'cardBgGradient' ), $dims( $attributes['cardRadius'] ?? [], 'radius' ), $dims( $attributes['cardPadding'] ?? [], 'padding' ), $shadow( $attributes['cardShadow'] ?? [] ) );
 if ( ! empty( $attributes['cardBorder'] ) ) $card = array_merge( $card, $H::border_to_css_props( $attributes['cardBorder'] ) );
 if ( '' !== $u( 'iconSpace' ) ) $card['gap'] = $u( 'iconSpace' );
 $card_hover = array_merge( $bg( 'cardBgHover', 'cardBgGradientHover' ), $shadow( $attributes['cardShadowHover'] ?? [] ) );
@@ -259,7 +264,8 @@ if ( 'inline' !== $badge_pos && 'ribbon' !== $badge_look ) {
 		$badge['top'] = $u( 'badgeTop' );
 	}
 	if ( '' !== $u( 'badgeSide' ) ) {
-		$badge[ 'top-left' === $badge_pos ? 'left' : 'right' ] = $u( 'badgeSide' );
+		// The corner is mirrored on a right-to-left page (the stylesheet is), so the offset is too.
+		$badge[ ( 'top-left' === $badge_pos ) !== is_rtl() ? 'left' : 'right' ] = $u( 'badgeSide' );
 	}
 }
 

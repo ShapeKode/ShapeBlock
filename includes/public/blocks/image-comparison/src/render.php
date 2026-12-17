@@ -164,7 +164,7 @@ $H::add_custom_style( $style_handle, $selector, $resp_css, [
 ?>
 <div <?php echo wp_kses_post( $block_wrap_attr ); ?>>
 	<div class="<?php echo esc_attr( $cmp_classes ); ?>">
-		<div class="shapeblock-comparison-container" data-offset="<?php echo esc_attr( $offset ); ?>" data-orientation="<?php echo esc_attr( $orientation ); ?>">
+		<div class="shapeblock-comparison-container" dir="ltr" data-offset="<?php echo esc_attr( $offset ); ?>" data-orientation="<?php echo esc_attr( $orientation ); ?>">
 			<?php if ( '' !== $before_url ) : ?>
 				<img class="shapeblock-comparison-before" src="<?php echo esc_url( $before_url ); ?>" alt="<?php echo esc_attr( $before['alt'] ?? __( 'Before', 'shapeblock' ) ); ?>">
 			<?php endif; ?>

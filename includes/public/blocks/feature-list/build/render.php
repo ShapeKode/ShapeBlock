@@ -109,8 +109,10 @@ if ( ! empty( $attributes['feaConnectorType'] ) ) $conn['border-style'] = $attri
 if ( '' !== $u( 'feaConnectorWidth' ) ) $conn['border-width'] = $u( 'feaConnectorWidth' );
 if ( ! empty( $attributes['feaConnectorColor'] ) ) $conn['border-color'] = $attributes['feaConnectorColor'];
 $conn_before = $conn;
-if ( 'left' === $dir && '' !== $u( 'feaConnectorPositionX' ) ) $conn_before['left'] = $u( 'feaConnectorPositionX' );
-if ( 'right' === $dir && '' !== $u( 'feaConnectorRightPositionX' ) ) $conn_before['right'] = $u( 'feaConnectorRightPositionX' );
+// The list is mirrored on a right-to-left page, so the side the offset is measured from is too.
+$conn_side   = is_rtl() ? ( 'left' === $dir ? 'right' : 'left' ) : $dir;
+if ( 'left' === $dir && '' !== $u( 'feaConnectorPositionX' ) ) $conn_before[ $conn_side ] = $u( 'feaConnectorPositionX' );
+if ( 'right' === $dir && '' !== $u( 'feaConnectorRightPositionX' ) ) $conn_before[ $conn_side ] = $u( 'feaConnectorRightPositionX' );
 
 // The connector line is a ::before on the wrapper element itself (which is the
 // scoped selector), so it can't go through the descendant-based sub_styles map.
@@ -150,7 +152,7 @@ if ( $block_margin_decls ) {
 // ---------------------------------------------------------------------------
 // Responsive (tablet / mobile) — padding, margin and typography only.
 // ---------------------------------------------------------------------------
-$resp = function ( $suffix ) use ( $attributes, $selector, $typo, $dims, $H, $dir, $connector ) {
+$resp = function ( $suffix ) use ( $attributes, $selector, $typo, $dims, $H, $dir, $connector, $conn_side ) {
 	// ensure_unit helper for a per-device (suffixed) attribute.
 	$uu = function ( $key ) use ( $attributes, $H, $suffix ) {
 		$k = $key . $suffix;
@@ -193,8 +195,8 @@ $resp = function ( $suffix ) use ( $attributes, $selector, $typo, $dims, $H, $di
 			$css .= $selector . ' .shapeblock-fea-list-icon::after{' . $after . '}';
 		}
 		$before = $conn;
-		if ( 'left' === $dir && '' !== $uu( 'feaConnectorPositionX' ) )       $before['left']  = $uu( 'feaConnectorPositionX' );
-		if ( 'right' === $dir && '' !== $uu( 'feaConnectorRightPositionX' ) )  $before['right'] = $uu( 'feaConnectorRightPositionX' );
+		if ( 'left' === $dir && '' !== $uu( 'feaConnectorPositionX' ) )       $before[ $conn_side ] = $uu( 'feaConnectorPositionX' );
+		if ( 'right' === $dir && '' !== $uu( 'feaConnectorRightPositionX' ) )  $before[ $conn_side ] = $uu( 'feaConnectorRightPositionX' );
 		$before_decls = $H::get_inline_styles( $before );
 		if ( $before_decls ) {
 			$css .= $selector . '.shapeblock-fea-list-wrapper.shapeblock-fea-list-connector.shapeblock-fea-list-dir-' . $dir . '::before{' . $before_decls . '}';

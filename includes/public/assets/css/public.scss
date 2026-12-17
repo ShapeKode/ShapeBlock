@@ -65,8 +65,8 @@
     }
 
     li+li {
-        margin-left: 10px;
-        padding-left: 10px;
+        margin-inline-start: 10px;
+        padding-inline-start: 10px;
     }
 }
 
@@ -79,7 +79,7 @@
                 &::before {
                     content: "";
                     position: absolute;
-                    left: -11px;
+                    inset-inline-start: -11px;
                     top: 6px;
                     width: 5px;
                     height: 5px;
@@ -103,7 +103,7 @@
         .shapeblock-post-meta-item {
             img {
                 width: 24px;
-                margin-right: 10px;
+                margin-inline-end: 10px;
                 border-radius: 100%;
             }
         }
@@ -125,7 +125,7 @@
                 &::before {
                     content: "|";
                     position: absolute;
-                    left: -11px;
+                    inset-inline-start: -11px;
                     font-weight: 500;
                     color: currentColor;
                 }

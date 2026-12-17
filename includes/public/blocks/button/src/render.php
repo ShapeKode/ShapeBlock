@@ -155,8 +155,8 @@ $icon_before = [];
 $icon_after  = [];
 if ( isset( $attributes['iconSpacing'] ) && '' !== $attributes['iconSpacing'] ) {
 	$sp = $H::ensure_unit( $attributes['iconSpacing'] );
-	$icon_before = [ 'margin-right' => $sp ];
-	$icon_after  = [ 'margin-left' => $sp, 'margin-right' => '0' ];
+	$icon_before = [ 'margin-inline-end' => $sp ];
+	$icon_after  = [ 'margin-inline-start' => $sp, 'margin-inline-end' => '0' ];
 }
 
 // Icon (normal).
@@ -213,9 +213,9 @@ $build_dev = function ( $suffix ) use ( $attributes, $typo, $dims, $H, $button_t
 	$after  = $box;
 	if ( isset( $attributes[ 'iconSpacing' . $suffix ] ) && '' !== $attributes[ 'iconSpacing' . $suffix ] ) {
 		$sp = $H::ensure_unit( $attributes[ 'iconSpacing' . $suffix ] );
-		$before['margin-right'] = $sp;
-		$after['margin-left']   = $sp;
-		$after['margin-right']  = '0';
+		$before['margin-inline-end'] = $sp;
+		$after['margin-inline-start'] = $sp;
+		$after['margin-inline-end']   = '0';
 	}
 
 	return [

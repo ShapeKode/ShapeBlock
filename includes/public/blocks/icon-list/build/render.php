@@ -109,7 +109,8 @@ if ( $hover_title ) {
 }
 $shift = ( '' !== $u( 'hoverShift' ) ) ? $u( 'hoverShift' ) : '';
 if ( '' !== $shift ) {
-	$moved      = 'right' === $dir ? 'translateX(calc(-1 * ' . $shift . '))' : 'translateX(' . $shift . ')';
+	// The row is mirrored on a right-to-left page, so the shift is too.
+	$moved      = ( 'right' === $dir ) !== is_rtl() ? 'translateX(calc(-1 * ' . $shift . '))' : 'translateX(' . $shift . ')';
 	$extra_css .= $selector . ' .shapeblock-icon-list:hover > .shapeblock-icon-list-link,'
 		. $selector . ' .shapeblock-icon-list:hover > .shapeblock-icon-list-icon,'
 		. $selector . ' .shapeblock-icon-list:hover > .shapeblock-icon-list-info{transform:' . $moved . '}';

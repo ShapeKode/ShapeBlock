@@ -21,6 +21,15 @@
 	place-items: center;
 }
 
+/* Right-to-left pages: prefix, number and suffix stay one left-to-right unit
+   ("180K", not "K180"): the row runs reversed, so it reads left to right.
+   The box itself still follows the block's alignment. */
+[dir="rtl"] .shapeblock-cnt-number-wrap {
+	flex-direction: row-reverse;
+	width: fit-content;
+	max-width: 100%;
+}
+
 .shapeblock-cnt-title {
 	font-weight: 400;
 	display: inline-block;

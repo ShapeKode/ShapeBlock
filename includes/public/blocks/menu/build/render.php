@@ -526,10 +526,12 @@ if ( ! $menu_wrap ) {
 // Overlay: turn the menu into an off-canvas drawer with a hamburger + backdrop.
 // "mobile" applies it below the breakpoint; "always" applies it on every screen.
 if ( $mobile_on ) {
-	$off    = ( 'left' === $drawer_side ) ? '-100%' : '100%';
+	// The default side ( right ) is the end of the line, so a right-to-left page
+	// slides the drawer in from the left, as the rest of the menu is mirrored.
+	$side   = ( 'right' === $drawer_side && is_rtl() ) ? 'left' : $drawer_side; // 'left' or 'right', both safe literals.
+	$off    = ( 'left' === $side ) ? '-100%' : '100%';
 	$w_css  = (int) $drawer_width . 'px';
 	$bg_css = shapeblock_menu_paint( $drawer_bg );
-	$side   = $drawer_side; // 'left' or 'right', both safe literals.
 
 	// Where the hamburger button sits on the row. `display:flex` makes it a block
 	// box so the auto margins can push it; it stays inside $drawer so the rule is
@@ -545,7 +547,8 @@ if ( $mobile_on ) {
 		return 'margin-left:0;margin-right:auto;';
 	};
 	$toggle_align  = isset( $attributes['toggleAlign'] ) ? $attributes['toggleAlign'] : 'left';
-	$toggle_margin = $toggle_margin_for( $toggle_align );
+	// The default ( left ) is the start of the line, which a right-to-left page mirrors.
+	$toggle_margin = in_array( $toggle_align, array( 'center', 'right' ), true ) ? $toggle_margin_for( $toggle_align ) : 'margin-inline-start:0;margin-inline-end:auto;';
 
 	// The rules that make the menu an off-canvas drawer.
 	$drawer  = '';
@@ -559,11 +562,11 @@ if ( $mobile_on ) {
 	$drawer .= $selector . '.is-open .shapeblock-menu-panel{transform:translateX(0);visibility:visible;}';
 	$drawer .= $selector . ' .shapeblock-menu-list{flex-direction:column;align-items:stretch;width:100%;' . ( $has_any_gap ? '' : 'gap:6px;' ) . '}';
 	$drawer .= $selector . ' .shapeblock-menu-list li{position:relative;width:100%;}';
-	// Every item ( link + sub-items ) fills the row, so the label sits left and the arrow far right.
+	// Every item ( link + sub-items ) fills the row, so the label sits at the start and the arrow at the far end.
 	$drawer .= $selector . ' .shapeblock-menu-list a{display:flex;align-items:center;box-sizing:border-box;width:100%;padding:12px 14px;}';
-	$drawer .= $selector . ' .shapeblock-menu-list .shapeblock-menu-sub-toggle{flex:0 0 auto;margin-left:auto;}';
+	$drawer .= $selector . ' .shapeblock-menu-list .shapeblock-menu-sub-toggle{flex:0 0 auto;margin-inline-start:auto;}';
 	// Sub-menus drop down as an indented accordion inside the drawer ( no side fly-out ).
-	$drawer .= $selector . ' .shapeblock-menu-list .sub-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border-radius:0;min-width:0;width:100%;padding:0 0 0 14px;max-height:0;overflow:hidden;transition:max-height 0.35s ease;}';
+	$drawer .= $selector . ' .shapeblock-menu-list .sub-menu{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border-radius:0;min-width:0;width:100%;padding:0;padding-inline-start:14px;max-height:0;overflow:hidden;transition:max-height 0.35s ease;}';
 	$drawer .= $selector . ' .menu-item-has-children.is-sub-open > .sub-menu{max-height:1200px;}';
 
 	// Mobile-only colours ( override the desktop colours while the drawer is active ).

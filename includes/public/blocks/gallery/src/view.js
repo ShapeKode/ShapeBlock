@@ -105,9 +105,12 @@
 			if (!lightbox.classList.contains('is-visible')) {
 				return;
 			}
-			if (e.key === 'ArrowRight') {
+			// On a right-to-left page the next image is to the left.
+			var forward = 'rtl' === window.getComputedStyle(lightbox).direction ? 'ArrowLeft' : 'ArrowRight';
+			var back    = 'ArrowRight' === forward ? 'ArrowLeft' : 'ArrowRight';
+			if (e.key === forward) {
 				show(current + 1);
-			} else if (e.key === 'ArrowLeft') {
+			} else if (e.key === back) {
 				show(current - 1);
 			} else if (e.key === 'Escape') {
 				close();

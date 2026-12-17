@@ -74,6 +74,11 @@
 			height: 60%;
 		}
 
+		/* Right-to-left pages: the arrows swap sides, so they point the other way too. */
+		[dir="rtl"] & svg {
+			transform: scaleX(-1);
+		}
+
 		&.swiper-button-disabled {
 			opacity: 0.35;
 			cursor: default;

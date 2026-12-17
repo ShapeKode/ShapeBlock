@@ -333,6 +333,11 @@
 		span.current {
 			cursor: default;
 		}
+
+		/* Right-to-left pages: "previous" and "next" point the way the pages read. */
+		[dir="rtl"] & :is(.prev, .next) i::before {
+			transform: scaleX(-1);
+		}
 	}
 }
 

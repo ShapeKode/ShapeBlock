@@ -84,8 +84,12 @@ if ( 'left' === $side ) {
 	$submit2_pos['right'] = 'auto';
 	$submit2_pos['left']  = ( '' !== $u( 'iconOffsetLeft' ) ) ? $u( 'iconOffsetLeft' ) : '15px';
 } else {
-	$submit2_pos['left'] = 'auto';
-	if ( '' !== $u( 'iconOffsetRight' ) ) $submit2_pos['right'] = $u( 'iconOffsetRight' );
+	// The default end of the field: the stylesheet mirrors it to the left on a
+	// right-to-left site, so the offset goes to that side as well.
+	$end  = is_rtl() ? 'left' : 'right';
+	$away = is_rtl() ? 'right' : 'left';
+	$submit2_pos[ $away ] = 'auto';
+	if ( '' !== $u( 'iconOffsetRight' ) ) $submit2_pos[ $end ] = $u( 'iconOffsetRight' );
 }
 
 // Input field (shared).

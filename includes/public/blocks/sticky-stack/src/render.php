@@ -150,6 +150,8 @@ $wrap_vars = function ( $s ) use ( $attributes, $u, $layout_for, $align_vars ) {
 	if ( '' !== $pos ) $o = array_merge( $o, $layout_for( $pos ) );
 	$al = isset( $attributes[ 'contentAlign' . $s ] ) ? (string) $attributes[ 'contentAlign' . $s ] : '';
 	if ( '' !== $al ) $o = array_merge( $o, $align_vars( $al ) );
+	// The default "left" means where the text starts, so it follows a right-to-left page.
+	if ( '' === $s && 'left' === $al ) $o['--ss-ta'] = 'start';
 	return $o;
 };
 

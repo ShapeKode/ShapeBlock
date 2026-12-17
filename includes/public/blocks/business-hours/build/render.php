@@ -340,7 +340,7 @@ $allowed_inline = $H::inline_allowed_html();
 			<li class="<?php echo esc_attr( $classes ); ?>" data-weekday="<?php echo esc_attr( (string) $r['weekday'] ); ?>" data-mode="<?php echo esc_attr( $r['mode'] ); ?>"<?php echo 'hours' === $r['mode'] ? ' data-open="' . esc_attr( (string) $r['open'] ) . '" data-close="' . esc_attr( (string) $r['close'] ) . '"' : ''; ?>>
 				<span class="shapeblock-bh__day"><span class="shapeblock-bh__day-name"><?php echo wp_kses( $r['day'], $allowed_inline ); ?></span><?php if ( $hl_today && '' !== trim( $today_label ) ) : ?><span class="shapeblock-bh__today"><?php echo esc_html( $today_label ); ?></span><?php endif; ?></span>
 				<?php if ( 'row' === $layout && 'none' !== $leader ) : ?><span class="shapeblock-bh__leader" aria-hidden="true"></span><?php endif; ?>
-				<span class="shapeblock-bh__time"><?php echo wp_kses( $r['time'], $allowed_inline ); ?></span>
+				<span class="shapeblock-bh__time"><bdi><?php echo wp_kses( $r['time'], $allowed_inline ); ?></bdi></span>
 			</li>
 		<?php endforeach; ?>
 	</ul>

@@ -97,7 +97,8 @@ if ( ! $is_editor ) {
 			$btn['left']  = $off;
 			$btn['right'] = 'auto';
 		} else {
-			$btn['right'] = $off;
+			// The default corner is mirrored to the left by the right-to-left stylesheet.
+			$btn[ is_rtl() ? 'left' : 'right' ] = $off;
 		}
 	} elseif ( 'left' === $position ) {
 		$btn['left']  = '28px';

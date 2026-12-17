@@ -243,6 +243,12 @@ function shapeblock_add_style_paths() {
 			continue;
 		}
 		$path = SHAPEBLOCK_PL_PATH . substr( strtok( $style->src, '?' ), strlen( SHAPEBLOCK_PL_URL ) );
+		// An inlined stylesheet is read from 'path', not from 'src': on a
+		// right-to-left site it must be the mirrored file that 'rtl' => 'replace'
+		// would have linked (see shapeblock_add_rtl_styles()).
+		if ( isset( $style->extra['rtl'] ) && 'replace' === $style->extra['rtl'] && is_rtl() ) {
+			$path = substr( $path, 0, -4 ) . '-rtl.css';
+		}
 		if ( is_readable( $path ) ) {
 			$styles->add_data( $handle, 'path', $path );
 		}
@@ -270,7 +276,16 @@ function shapeblock_add_rtl_styles() {
 	}
 	$styles = wp_styles();
 	foreach ( $styles->registered as $handle => $style ) {
-		if ( 0 !== strpos( $handle, 'shapeblock-' ) || ! is_string( $style->src ) || isset( $style->extra['rtl'] ) ) {
+		if ( 0 !== strpos( $handle, 'shapeblock-' ) || ! is_string( $style->src ) ) {
+			continue;
+		}
+		if ( isset( $style->extra['rtl'] ) ) {
+			// WordPress marks a block.json "file:" stylesheet with a ".min"
+			// suffix even when the file has none, and then looks for
+			// "index-rtl.min.css" instead of "index-rtl.css". Clear it.
+			if ( ! empty( $style->extra['suffix'] ) && false === strpos( $style->src, $style->extra['suffix'] . '.css' ) ) {
+				$style->extra['suffix'] = '';
+			}
 			continue;
 		}
 		if ( 0 !== strpos( $style->src, SHAPEBLOCK_PL_URL ) ) {

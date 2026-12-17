@@ -95,7 +95,7 @@ $icon_row  = $icon_on && in_array( $icon_pos, [ 'left', 'right' ], true );
 $title_col = in_array( $title_pos, [ 'top', 'bottom' ], true );
 $align_css = function ( $align ) use ( $icon_row, $icon_pos, $title_col ) {
 	$flex = [ 'start' => 'flex-start', 'center' => 'center', 'end' => 'flex-end' ];
-	$text = [ 'start' => 'left', 'center' => 'center', 'end' => 'right' ];
+	$text = [ 'start' => 'start', 'center' => 'center', 'end' => 'end' ];
 	$legacy = [ 'flex-start' => 'start', 'flex-end' => 'end', 'left' => 'start', 'right' => 'end' ];
 	if ( isset( $legacy[ $align ] ) ) {
 		$align = $legacy[ $align ];

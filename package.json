@@ -94,8 +94,10 @@
         "build:grid": "sass --no-source-map --style=expanded assets/lib/bootstrap/bootstrap-grid.scss assets/lib/bootstrap/bootstrap-grid.css",
         "start:stickyStack": "wp-scripts start --webpack-src-dir=includes/public/blocks/sticky-stack/src --output-path=includes/public/blocks/sticky-stack/build",
         "build:stickyStack": "wp-scripts build --webpack-src-dir=includes/public/blocks/sticky-stack/src --output-path=includes/public/blocks/sticky-stack/build",
-        "build:icons": "node includes/public/assets/icon/build-library.mjs"
+        "build:icons": "node includes/public/assets/icon/build-library.mjs",
+        "build:rtl": "rtlcss includes/public/blocks/menu/build/style-index.css includes/public/blocks/menu/build/style-index-rtl.css && rtlcss includes/public/assets/css/template-library.css includes/public/assets/css/template-library-rtl.css && rtlcss includes/admin/assets/mcp-admin.css includes/admin/assets/mcp-admin-rtl.css"
     },
+    "rtlcssConfig": {},
     "devDependencies": {
         "@ant-design/icons": "^6.1.0",
         "@wordpress/scripts": "^32.4.0",

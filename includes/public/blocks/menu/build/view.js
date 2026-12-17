@@ -118,8 +118,10 @@
 		// drawer transition so it doesn't visibly slide across the screen at the breakpoint.
 		// A dropdown that would run past the right edge of the screen opens to the left of its
 		// item instead (and its side flyouts to the left too), so a closed dropdown near the
-		// edge never makes the page wider than the screen. Parents come before their children
-		// in the list, so a flyout is measured after its own dropdown has moved.
+		// edge never makes the page wider than the screen. On a right-to-left page it is all
+		// mirrored: dropdowns open leftwards, so the left edge is the one checked.
+		// Parents come before their children in the list, so a flyout is measured after its
+		// own dropdown has moved.
 		function fitDropdowns() {
 			var subs = nav.querySelectorAll( '.shapeblock-menu-list .sub-menu' );
 			Array.prototype.forEach.call( subs, function ( sub ) {
@@ -132,8 +134,10 @@
 				return;
 			}
 			var edge = document.documentElement.clientWidth;
+			var rtl  = 'rtl' === window.getComputedStyle( nav ).direction;
 			Array.prototype.forEach.call( subs, function ( sub ) {
-				if ( sub.getBoundingClientRect().right > edge ) {
+				var box = sub.getBoundingClientRect();
+				if ( rtl ? box.left < 0 : box.right > edge ) {
 					sub.classList.add( 'shapeblock-sub-flip' );
 				}
 			} );

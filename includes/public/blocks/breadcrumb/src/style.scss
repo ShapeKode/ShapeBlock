@@ -89,6 +89,13 @@
 		vertical-align: middle;
 	}
 
+	/* Right-to-left pages: an arrow separator points the way the trail reads. */
+	[dir="rtl"] & svg.shapeblock-breadcrumb-separator,
+	[dir="rtl"] & .shapeblock-breadcrumb-separator[class*="-right"],
+	[dir="rtl"] & .shapeblock-breadcrumb-separator[class*="-left"] {
+		transform: scaleX(-1);
+	}
+
 	.shapeblock-breadcrumb-home-icon {
 		position: relative;
 		display: inline-flex;

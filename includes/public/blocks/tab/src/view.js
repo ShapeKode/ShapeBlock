@@ -70,9 +70,12 @@
 			}
 			btn.addEventListener('keydown', function (e) {
 				var next = -1;
-				if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+				// On a right-to-left page the next tab is to the left.
+				var forward = 'rtl' === window.getComputedStyle(btn).direction ? 'ArrowLeft' : 'ArrowRight';
+				var back    = 'ArrowRight' === forward ? 'ArrowLeft' : 'ArrowRight';
+				if (e.key === forward || e.key === 'ArrowDown') {
 					next = (index + 1) % tabs.length;
-				} else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+				} else if (e.key === back || e.key === 'ArrowUp') {
 					next = (index - 1 + tabs.length) % tabs.length;
 				} else if (e.key === 'Home') {
 					next = 0;

@@ -258,8 +258,8 @@ $btn_icon_before = [];
 $btn_icon_after  = [];
 if ( isset( $attributes['buttonIconSpacing'] ) && '' !== $attributes['buttonIconSpacing'] ) {
 	$bis = $H::ensure_unit( $attributes['buttonIconSpacing'] );
-	$btn_icon_before = [ 'margin-right' => $bis ];
-	$btn_icon_after  = [ 'margin-left' => $bis ];
+	$btn_icon_before = [ 'margin-inline-end' => $bis ];
+	$btn_icon_after  = [ 'margin-inline-start' => $bis ];
 }
 
 // ---- Button subtext ----
@@ -334,8 +334,8 @@ $build_dev = function ( $suffix ) use ( $attributes, $typo, $dims, $H, $ribbon_s
 	$btn_icon_after  = [];
 	if ( isset( $attributes[ 'buttonIconSpacing' . $suffix ] ) && '' !== $attributes[ 'buttonIconSpacing' . $suffix ] ) {
 		$bis             = $H::ensure_unit( $attributes[ 'buttonIconSpacing' . $suffix ] );
-		$btn_icon_before = [ 'margin-right' => $bis ];
-		$btn_icon_after  = [ 'margin-left' => $bis ];
+		$btn_icon_before = [ 'margin-inline-end' => $bis ];
+		$btn_icon_after  = [ 'margin-inline-start' => $bis ];
 	}
 
 	// Button subtext.
